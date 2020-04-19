@@ -18,7 +18,7 @@ STA addr   // RAM[addr] = A Register
 JMP addr   // Program Counter = RAM[addr]
 OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
-NOP 0x0    // No Operation 
+NOP 0x0    // No Operation (must come after HLT)
 ```
 With this expanded instruction set, the SAP1Emu emulator can run much more sophisticated programs.
 
