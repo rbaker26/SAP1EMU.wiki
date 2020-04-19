@@ -7,7 +7,7 @@
 5. Each line of code must be 8-bits wide
 
 ## File Example
-On the [Assembly File]() page, the example used the following program:
+On the [Assembly File](./SAP1Emu-Assembly-File-Format) page, the example used the following program:
 LDA 0xD
 ADD 0xE
 ADD 0xF
