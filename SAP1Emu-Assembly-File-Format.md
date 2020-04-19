@@ -8,6 +8,8 @@ All SAP1Emu Assembly Files must end with the ".s" extension.
 
 ## The Assembly File
 SAP1Emu Assembly Files are broken up into two different sections: Program and Data, and have at max 16 lines of code.
+
+### Program Section
 Each line of code must have an instruction and an operand.
 An example of a proper line of code is the following:
 ```c++
@@ -19,6 +21,7 @@ Please Note: <br>
 The SAP1Emu Emulator does not support comments or extra white-space. 
 In the future, the SAP1Emu might support comments, but it is low on the priority list.
 
+### Data Section
 Data can be entered into the Data Section of the program which occurs after the HLT statement.
 To input data, simply convert your values into two 4-bit hex values separated by a space.
 For example:
@@ -28,6 +31,7 @@ For example:
 0x0 0x1    // 1
 ```
 
+### Macros
 
 The following is an example of a SAP1Emu Assembly File.
 ```c++
