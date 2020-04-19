@@ -20,3 +20,9 @@ OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
 ```
 With this expanded instruction set, the SAP1Emu emulator can run much more sophisticated programs.
+
+### Macros
+The SAP1Emu Instruction Set also has one macro
+```bash
+...
+```
