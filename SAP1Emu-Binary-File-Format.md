@@ -40,3 +40,30 @@ Remember the "..." will fill the area between the end of the program section and
 00001111
 00001101
 ```
+
+## Representation in Memory
+When the SAP1Emu Engine starts, the first thing it does is loads the given program into the RAM of the SAP1Emu Emulator.
+If the above binary file was loaded into the RAM, it would look like the following:
+
+```c++
+--------------------------
+|  Address  |  Value     | 
+|-----------|------------|
+|      0x0  |  00001101  |
+|      0x1  |  00011110  |
+|      0x2  |  00011111  |
+|      0x3  |  11100000  |
+|      0x4  |  11110000  |
+|      0x5  |  00000000  |
+|      0x6  |  00000000  |
+|      0x7  |  00000000  |
+|      0x8  |  00000000  |
+|      0x9  |  00000000  |
+|      0xA  |  00000000  |
+|      0xB  |  00000000  |
+|      0xC  |  00000000  |
+|      0xD  |  00101000  |
+|      0xE  |  00001111  |
+|      0xF  |  00001101  |
+--------------------------
+```
