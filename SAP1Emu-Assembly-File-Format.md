@@ -7,6 +7,15 @@ For more about SAP1Emu Binary files, visit the [Binary File](./SAP1Emu-Binary-Fi
 All SAP1Emu Assembly Files must end with the ".s" extension.
 
 ## The Assembly File
+SAP1Emu Assembly Files are broken up into two different sections: Program and Data, and have at max 16 lines of code.
+Each line of code must have an instruction and an operand.
+An example of a proper line of code is the following:
+```c++
+LDA 0xF
+```
+
+This piece of code starts with an instruction and ends with an operand, in this case, a memory address.
+It does not support comments or extra white-space. 
 The following is an example of a SAP1Emu Assembly File.
 ```c++
 LDA 0xD
