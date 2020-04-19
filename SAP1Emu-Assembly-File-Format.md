@@ -68,12 +68,17 @@ Print(A)
 Exit()
 ```
 
-When written in SAP1Emu Assembly, the program would look like this:
-
+Note: <br>
+This program has 16 lines of code. This is required because the program will loaded into the RAM and addressed by the program counter in the fetch-decode-execute cycles.
+To achieve the 16 lines of code, this program is filled with NOP's.  A NOP or no operation will fill that part of the RAM with all zeros.
 
 ### Macros
+To make programming in SAP1Emu Assembly, the Assembler supports one macro, the "..." macro.
+This will fill all the space between the beginning of the data section and the end of the program section with NOP's.
 
-The following is an example of a SAP1Emu Assembly File.
+The following is an example of the same program as above.
+Note how the "..." comes right after the HLT and before the first piece of data.
+During assembly, the assembler will replace the "..." with the correct amount of NOP's to make the program 16 lines long. 
 ```c++
 LDA 0xD
 ADD 0xE
