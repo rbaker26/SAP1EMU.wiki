@@ -15,7 +15,20 @@ LDA 0xF
 ```
 
 This piece of code starts with an instruction and ends with an operand, in this case, a memory address.
-It does not support comments or extra white-space. 
+Please Note: <br>
+The SAP1Emu Emulator does not support comments or extra white-space. 
+In the future, the SAP1Emu might support comments, but it is low on the priority list.
+
+Data can be entered into the Data Section of the program which occurs after the HLT statement.
+To input data, simply convert your values into two 4-bit hex values separated by a space.
+For example:
+```c++
+0xF 0xF    // 255
+0xA 0x8    // 168
+0x0 0x1    // 1
+```
+
+
 The following is an example of a SAP1Emu Assembly File.
 ```c++
 LDA 0xD
