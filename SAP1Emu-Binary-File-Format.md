@@ -20,6 +20,7 @@ HLT 0x0
 0x0 0xD
 ```
 If this program was assembled it would look like the following:
+Remember the "..." will fill the area between the end of the program section and the beginning of the data section with NOP's.
 ```
 00001101
 00011110
