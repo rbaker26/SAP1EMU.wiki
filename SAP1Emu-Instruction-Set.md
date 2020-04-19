@@ -23,7 +23,7 @@ With this expanded instruction set, the SAP1Emu emulator can run much more sophi
 
 ### Macros
 The SAP1Emu Instruction Set also has one macro:
-```bash
+```c++
 ...        // Fill with zeros until the data section
 ```
 Its usage is covered in the [Assembly File](./SAP1Emu-Assembly-File-Format) page.
