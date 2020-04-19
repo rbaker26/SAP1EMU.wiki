@@ -7,6 +7,7 @@ If you need a particular binary that is not yet listed, either submit an issue v
 
 ## Testing the Download
 Once you have unpacked the files, run the following to ensure everything works:
+
 Windows10:
 ```bash
 test.bat
