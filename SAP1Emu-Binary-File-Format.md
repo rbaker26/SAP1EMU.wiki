@@ -8,6 +8,7 @@
 
 ## File Example
 On the [Assembly File](./SAP1Emu-Assembly-File-Format) page, the example used the following program:
+```c++
 LDA 0xD
 ADD 0xE
 ADD 0xF
@@ -17,3 +18,4 @@ HLT 0x0
 0x2 0x8
 0x0 0xF
 0x0 0xD
+```
