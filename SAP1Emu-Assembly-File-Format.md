@@ -31,6 +31,14 @@ For example:
 0x0 0x1    // 1
 ```
 ### Example SAP1Emu Program
+Here we have a program that preforms the following pseudocode:
+```c++
+A = RAM[0xD]
+A = A + RAM[0xE]
+A = A + RAM[0xF]
+Out = A
+Exit()
+```
 ```c++
 LDA 0xD
 ADD 0xE
