@@ -6,6 +6,7 @@ ADD addr   // A Register = A Register + RAM[addr]
 SUB addr   // A Register = A Register - RAM[addr]
 OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
+NOP 0x0    // No Operation 
 ```
 
 ## SAP1Emu's Expanded Instruction Set
