@@ -31,25 +31,7 @@ For example:
 0x0 0x1    // 1
 ```
 ### Example SAP1Emu Program
-Here we have a program that preforms the following pseudocode:
-```c++
-A = RAM[0xD]
-A = A + RAM[0xE]
-A = A + RAM[0xF]
-Print(A)
-Exit()
-```
-
-Solving for the references and converting the hex to decimal, the pseudocode would look like the following:
-```c++
-A = 40
-A = A + 15
-A = A + 13
-Print(A)
-Exit()
-```
-
-When written in SAP1Emu Assembly, the program would look like this:
+Here we have a SAP1Emu Assembly Program with its pseudocode below it:
 ```c++
 LDA 0xD
 ADD 0xE
@@ -68,6 +50,25 @@ NOP 0x0
 0x0 0xF
 0x0 0xD
 ```
+
+```c++
+A = RAM[0xD]
+A = A + RAM[0xE]
+A = A + RAM[0xF]
+Print(A)
+Exit()
+```
+
+Solving for the references and converting the hex to decimal, the pseudocode would look like the following:
+```c++
+A = 40
+A = A + 15
+A = A + 13
+Print(A)
+Exit()
+```
+
+When written in SAP1Emu Assembly, the program would look like this:
 
 
 ### Macros
