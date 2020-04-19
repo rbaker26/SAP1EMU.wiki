@@ -6,7 +6,6 @@ ADD addr   // A Register = A Register + RAM[addr]
 SUB addr   // A Register = A Register - RAM[addr]
 OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
-NOP 0x0    // No Operation 
 ```
 
 ## SAP1Emu's Expanded Instruction Set
@@ -19,6 +18,7 @@ STA addr   // RAM[addr] = A Register
 JMP addr   // Program Counter = RAM[addr]
 OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
+NOP 0x0    // No Operation 
 ```
 With this expanded instruction set, the SAP1Emu emulator can run much more sophisticated programs.
 
