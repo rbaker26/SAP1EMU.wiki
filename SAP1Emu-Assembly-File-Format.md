@@ -47,7 +47,9 @@ A = A + 15
 A = A + 13
 Print(A)
 Exit()
+```
 
+When written in SAP1Emu Assembly, the program would look like this:
 ```c++
 LDA 0xD
 ADD 0xE
