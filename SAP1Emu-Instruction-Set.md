@@ -26,4 +26,4 @@ The SAP1Emu Instruction Set also has one macro:
 ```bash
 ...        // Fill with zeros until the data section
 ```
-Its usage is covered in the 
+Its usage is covered in the [Assembly File] page.
