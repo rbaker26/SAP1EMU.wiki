@@ -36,9 +36,18 @@ Here we have a program that preforms the following pseudocode:
 A = RAM[0xD]
 A = A + RAM[0xE]
 A = A + RAM[0xF]
-Out = A
+Print(A)
 Exit()
 ```
+
+Solving for the references and converting the hex to decimal, the pseudocode would look like the following:
+```c++
+A = 40
+A = A + 15
+A = A + 13
+Print(A)
+Exit()
+
 ```c++
 LDA 0xD
 ADD 0xE
