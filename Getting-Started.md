@@ -5,7 +5,7 @@ The SAP1EMU Project was written in C#'s .Net Core framework.  This means Linux a
 
 If you need a particular binary that is not yet listed, either submit an issue via the [Issues](../issues) page or clone the repo and build your own binary.
 
-Please note: \\
+Please note: <br>
 While the SAP1Emu Project may run on older versions of Windows, it is not supported and Issues regarding its compatibility will be closed.
 
 ## Testing the Download
