@@ -1,5 +1,6 @@
 ## Download the Files
-To get started download the latest release for your system at the [Releases](../releases) page.
+To get started download the latest release for your system at the [Releases](../releases) page. <br>
+These are run-in-place files and will not require any installation besides making sure you have the correct .Net Runtime installed on your computer.
 
 The SAP1EMU Project was written in C#'s .Net Core framework.  This means Linux and macOS versions will be possible, but x86_64 Windows10 binaries will be the first to be supported.  
 
@@ -18,7 +19,7 @@ test.bat
 
 Linux:
 ```bash
-chmod +x test.sh
+sudo chmod +x test.sh
 ./test.sh
 ```
 
