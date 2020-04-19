@@ -1,5 +1,5 @@
 ## File Requirements 
-1The SAP1Emu Binary File has some pretty simple requirements.
+The SAP1Emu Binary File has some pretty simple requirements.
 1. All Binary Files must end with the ".b" file extension 
 2. Each binary file must have exactly 16 lines of code
 3. Each line of code must contain only 1's and 0's with no nibbles-spaces or trailing end-spaces
