@@ -24,12 +24,14 @@ With this expanded instruction set, the SAP1Emu emulator can run much more sophi
 
 #### Memory Referenced Intructions
 A memory referenced instruction is an instruction that takes a memory address as its operand.
-All memory address in SAP1Emu Assembly must be a 4-bit hex value in the form 0xH.
+All memory address in SAP1Emu Assembly must be a 4-bit hex value in the form 0xH. <br>
 LDA, ADD, SUB, STA, and JMP are all memory referenced instructions.
 
 #### Non-Memory Referenced Instruction
 A non-memory referenced instruction still needs an operand, but it does not do anything.
-By convention, it is suggested to use 0x0 after a non-memory referenced instruction.
+By convention, it is suggested to use 0x0 after a non-memory referenced instruction.<br>
+OUT, HLT and NOP are all non-memory referenced instructions.
+
 
 
 ### Macros
