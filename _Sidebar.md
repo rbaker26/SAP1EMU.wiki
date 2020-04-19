@@ -1,4 +1,4 @@
-### SAP1Emu Project fffffffffffffffffffffff
+### SAP1Emu Project fffffffff
 * [Home](./home)
 * [The SAP-1 Computer](./The-SAP1-Computer)
 * [Getting Started](./Getting-Started)
