@@ -5,6 +5,7 @@ The SAP1Emu Binary File has some pretty simple requirements.
 3. Each line of code must contain only 1's and 0's with no nibbles-spaces or trailing end-spaces
 4. Each line of code must be terminated with a newline (CR LF for Windows and LF for Linux/macOS)
 5. Each line of code must be 8-bits wide
+6. The Binary File cannot have any extra newline characters after the 16th line of code
 
 ## File Example
 On the [Assembly File](./SAP1Emu-Assembly-File-Format) page, the example used the following program:
