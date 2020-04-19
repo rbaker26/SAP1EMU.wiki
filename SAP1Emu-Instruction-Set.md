@@ -22,6 +22,16 @@ NOP 0x0    // No Operation (must come after HLT)
 ```
 With this expanded instruction set, the SAP1Emu emulator can run much more sophisticated programs.
 
+#### Memory Referenced Intructions
+A memory referenced instruction is an instruction that takes a memory address as its operand.
+All memory address in SAP1Emu Assembly must be a 4-bit hex value in the form 0xH.
+LDA, ADD, SUB, STA, and JMP are all memory referenced instructions.
+
+#### Non-Memory Referenced Instruction
+A non-memory referenced instruction still needs an operand, but it does not do anything.
+By convention, it is suggested to use 0x0 after a non-memory referenced instruction.
+
+
 ### Macros
 The SAP1Emu Instruction Set also has one macro:
 ```c++
