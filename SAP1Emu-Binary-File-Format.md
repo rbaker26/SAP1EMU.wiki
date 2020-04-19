@@ -43,6 +43,7 @@ Remember the "..." will fill the area between the end of the program section and
 
 ## Representation in Memory
 When the SAP1Emu Engine starts, the first thing it does is loads the given program into the RAM of the SAP1Emu Emulator.
+
 If the above binary file was loaded into the RAM, it would look like the following:
 
 ```c++
