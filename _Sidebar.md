@@ -5,7 +5,7 @@
 * SAP1Emu
   * [Instruction Set](./SAP1Emu-Instruction-Set)
   * [Assembly File](./SAP1Emu-Assembly-File-Format)
-  * [Binary File]()
+  * [Binary File](./SAP1Emu-Binary-File-Format)
   * [Assembler]()
   * [Emulator]()
 
