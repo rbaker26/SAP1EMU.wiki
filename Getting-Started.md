@@ -1,1 +1,1 @@
-fasd
+To get started download the latest release for your system at the [Releases](../releases) page.
