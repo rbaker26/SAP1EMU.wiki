@@ -1,4 +1,4 @@
-## Malvino's SAP-1 Instructions
+## Malvino's SAP-1 Instruction Set
 The SAP-1 Computer outlined by Malvino supported only five instructions:
 ```c++
 LDA addr   // A Register = RAM[addr] 
@@ -7,3 +7,6 @@ SUB addr   // A Register = A Register - RAM[addr]
 OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
 ```
+
+## SAP1Emu's Expanded Instruction Set
+The SAP1Emu Project expands on this by adding more instructions.  It is still fully compatible with Malvino's instruction set without any side effects. If you don't want to use the expanded instruction set, you simply don't use them in your program.
