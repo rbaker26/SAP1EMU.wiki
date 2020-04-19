@@ -19,3 +19,18 @@ HLT 0x0
 0x0 0xF
 0x0 0xD
 ```
+If this program was assembled it would look like the following:
+```
+0000
+0001
+0001
+1110
+1111
+
+00000000
+00000000
+00000000
+
+0010 1000
+0000 1111
+0000 1101
