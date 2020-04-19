@@ -1,1 +1,8 @@
-dsfasdf
+The SAP1Emu Binary File has some pretty simple requirements.
+1. All Binary Files must end with the ".b" file extension 
+2. Each binary file must have exactly 16 lines of code
+3. Each line of code must contain only 1's and 0's with no nibbles-spaces or trailing end-spaces
+4. Each line of code must be terminated with a newline (CR LF for Windows and LF for Linux/macOS)
+5. Each line of code must be 8-bits wide
+
+On the Assembly File page, the example used the following program:
