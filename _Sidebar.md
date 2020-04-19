@@ -1,4 +1,4 @@
-# My menu
+## SAP1Emu Wiki
 * [Home][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
