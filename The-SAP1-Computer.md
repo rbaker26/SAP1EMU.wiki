@@ -10,6 +10,7 @@ The components are the following:
 * B Register
 * Output Register
 * Binary Display
+
 The block diagram of their connections can be seen below.
 ![SAP1 Diagram](https://github.com/rbaker26/SAP1EMU/raw/master/wiki/sap1_diagram.jpeg)
 
