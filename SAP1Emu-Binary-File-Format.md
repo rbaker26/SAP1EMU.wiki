@@ -20,8 +20,8 @@ HLT 0x0
 0x0 0xF
 0x0 0xD
 ```
-If this program was assembled it would look like the following:
-Remember the "..." will fill the area between the end of the program section and the beginning of the data section with NOP's.
+If this program was assembled it would look like the following:<br>
+
 ```
 00001101
 00011110
@@ -40,6 +40,7 @@ Remember the "..." will fill the area between the end of the program section and
 00001111
 00001101
 ```
+Remember the "..." will fill the area between the end of the program section and the beginning of the data section with NOP's.
 
 ## Representation in Memory
 When the SAP1Emu Engine starts, the first thing it does is loads the given program into the RAM of the SAP1Emu Emulator.
