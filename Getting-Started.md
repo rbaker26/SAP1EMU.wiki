@@ -22,5 +22,7 @@ Linux:
 sudo chmod +x test.sh
 ./test.sh
 ```
+The test files will inform you if there are any problems running the binaries on your particular system.
 
+Once the test file passes, you are ready to run your first SAP1Emu Program.
 
