@@ -69,8 +69,8 @@ Exit()
 ```
 
 Note: <br>
-This program has 16 lines of code. This is required because the program will loaded into the RAM and addressed by the program counter in the fetch-decode-execute cycles.
-To achieve the 16 lines of code, this program is filled with NOP's.  A NOP or no operation will fill that part of the RAM with all zeros.
+This program has 16 lines of code. This is required because the program will be loaded into the RAM and addressed by the program counter in the fetch-decode-execute cycles.
+To achieve the 16 lines of code, this program is filled with NOP's.  A NOP or no-operation will fill that part of the RAM with all zeros.
 
 ### Macros
 To make programming in SAP1Emu Assembly easier, the Assembler supports one macro, the "..." macro.
