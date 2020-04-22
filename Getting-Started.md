@@ -14,6 +14,8 @@ Note, at this time the project only plans to support a GUI Application for the W
 If a Linux/OSX GUI is made, it will probably be an ASP.Net Core WebApp + Electron, but that is not even on the schedule yet.
 
 ## FAQ
+### How do I install the correct .Net Runtimes?
+https://docs.microsoft.com/en-us/dotnet/core/install/linux-package-manager-ubuntu-1910
 ### What if my Platform is not supported?
 If you need a particular binary that is not yet listed, either submit an issue via the [Issues](../issues) page or clone the repo and build your own binary.
 
