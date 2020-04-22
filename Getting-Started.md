@@ -21,7 +21,7 @@ If you need a particular binary that is not yet listed, either submit an issue v
 Maybe, but it will not be supported.  Any issues submitted regarding older versions of Windows will be closed.
 
 ## Testing the Download
-If you wish to download some premade SAP1Emu Programs and test files, you can down them [here](https://github.com/rbaker26/SAP1EMU/tree/master/test_install)
+If you wish to download some premade SAP1Emu Programs and test files, you can download them [here](https://github.com/rbaker26/SAP1EMU/tree/master/test_install)
 
 Windows10:
 ```bash
