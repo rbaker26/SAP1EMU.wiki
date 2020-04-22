@@ -1,6 +1,17 @@
 ## Download the Files
 To get started download the latest release for your system at the [Releases](../releases) page. <br>
-These are run-in-place files and will not require any installation besides making sure you have the correct .Net Runtime installed on your computer.
+The following platforms will be supported:
+* Windows10-ARM
+* Windows10-x64
+* OSX.10.14-x64
+* Linux-ARM
+* Linux-x64
+* Linux-MUSL-x64
+
+Note, at this time the project only plans to support a GUI Application for the Windows10-x64 platform because, at this time, WPF does not support .Net Core on non-Windows machines.  
+If a Linux/OSX GUI is made, it will probably be an ASP.Net Core WebApp + Electron, but that is not even on the schedule yet.
+
+
 
 The SAP1EMU Project was written in C#'s .Net Core framework.  This means Linux and macOS versions will be possible, but x86_64 Windows10 binaries will be the first to be supported.  
 
