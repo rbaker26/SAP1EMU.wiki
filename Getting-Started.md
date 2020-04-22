@@ -28,7 +28,7 @@ Windows10:
 test.bat
 ```
 
-Linux:
+Linux/OSX:
 ```bash
 sudo chmod +x test.sh
 ./test.sh
