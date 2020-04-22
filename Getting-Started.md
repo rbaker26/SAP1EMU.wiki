@@ -8,17 +8,17 @@ The following platforms will be supported:
 * Linux-x64
 * Linux-MUSL-x64
 
+If you already have the proper .Net Runtimes installed on your machine, you can use the regular download for your platform.  If you do not have the proper runtimes installed or you are seeing runtime errors, try the Self-Contained version of your platform's release.
+
 Note, at this time the project only plans to support a GUI Application for the Windows10-x64 platform because, at this time, WPF does not support .Net Core on non-Windows machines.  
 If a Linux/OSX GUI is made, it will probably be an ASP.Net Core WebApp + Electron, but that is not even on the schedule yet.
 
-
-
-The SAP1EMU Project was written in C#'s .Net Core framework.  This means Linux and macOS versions will be possible, but x86_64 Windows10 binaries will be the first to be supported.  
-
+## FAQ
+### What if my Platform is not supported?
 If you need a particular binary that is not yet listed, either submit an issue via the [Issues](../issues) page or clone the repo and build your own binary.
 
-Please note: <br>
-While the SAP1Emu Project may run on older versions of Windows, it is not supported and Issues regarding its compatibility will be closed.
+### Will this run on older versions of Window? 
+Maybe, but it will not be supported.  Any issues submitted regarding older versions of Windows will be closed.
 
 ## Testing the Download
 Once you have unpacked the files, run the following to ensure everything works:
