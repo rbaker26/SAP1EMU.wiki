@@ -26,7 +26,7 @@ Click on your platform to be taken to the correct Microsoft Docs Page.
 ### What if my Platform is not supported?
 If you need a particular binary that is not yet listed, either submit an issue via the [Issues](../issues) page or clone the repo and build your own binary.
 
-### Will this run on older versions of Window? 
+### Will this run on older versions of Windows? 
 Maybe, but it will not be supported.  Any issues submitted regarding older versions of Windows will be closed.
 
 ## Testing the Download
