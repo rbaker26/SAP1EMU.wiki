@@ -10,7 +10,7 @@ The following platforms will be supported:
 
 If you already have the proper .Net Runtimes installed on your machine, you can use the regular download for your platform.  If you do not have the proper runtimes installed or you are seeing runtime errors, try the Self-Contained version of your platform's release.
 
-In addition to the Command-Line Programs, the SAP1Emu Project will also support a single GUI using Electron.NET, a wrapper around Electron allowing for ASP.NET Core Linkage. <br>
+In addition to the command-line programs, the SAP1Emu Project will also support a single GUI using Electron.NET, a wrapper around Electron allowing for ASP.NET Core Linkage. <br>
 This GUI should be able to run on Windows, Linux, and OSX with x64-bit architecture. ARM will most likely not be supported.
 
 ## FAQ
