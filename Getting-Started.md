@@ -1,5 +1,5 @@
 ## Download the Files
-To get started download the latest release for your system at the [Releases](/releases/latest) page. <br>
+To get started download the latest release for your system at the [Releases](../releases/latest) page. <br>
 The following platforms will be supported:
 * Windows10-ARM
 * Windows10-x64
