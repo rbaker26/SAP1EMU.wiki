@@ -1,6 +1,6 @@
 SAP1Emu is a project designed to emulate the SAP-1 Computer featured in the textbook Digital Computer Electronics by Malvino & Brown.
 
-### SAP1Emu Project
+### SAP1Emu Project - Table of Contents
 * [Home](./home)
 * [The SAP-1 Computer](./The-SAP1-Computer)
 * [Getting Started](./Getting-Started)
