@@ -34,7 +34,8 @@ Run the following commands
 ```bash
 wget https://github.com/rbaker26/SAP1EMU/releases/download/1.0.6-beta/SAP1Emu-CLI-linux-x64-self-contained.tar
 tar -xvf ./SAP1Emu-CLI-linux-x64-self-contained.tar
-cd linux-x64-self-contained/
+mv linux-x64-self-contained/ SAP1Emu-CLI-linux-x64-self-contained/
+cd SAP1Emu-CLI-linux-x64-self-contained/
 ls -l
 ```
 
