@@ -37,5 +37,14 @@ cmd
 [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to5.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to5.PNG?raw=true)
 [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to6.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to6.PNG?raw=true)
 
+3. Once the Command Prompt window opens, type in the following and _enter_
+```cmd 
+SAP1Emu.exe
+```
+
+You should see the following output:
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to7.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to7.PNG?raw=true)
+
+If you see an error message regarding the .Net Core Runtime, please install using the link about (Extracting the Files, Step #6)
 
 
