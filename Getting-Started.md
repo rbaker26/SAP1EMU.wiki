@@ -27,6 +27,12 @@ The files come in .zip or .tar file to save space when uploading. You may need s
 5. Click on this new folder
 
 
+**Mac OSX**
+
+
+**Linux x64**
+
+
 ## FAQ
 
 ### How do I install the correct .Net Runtimes?
