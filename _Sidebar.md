@@ -5,6 +5,7 @@
   * [Windows](./Getting-Started-Windows)
   * [Mac OSX](./Getting-Started-Mac-OSX)
   * [Linux](./Getting-Started-Linux)
+  * [Linux](./Writing-your-First-Program)
 * SAP1Emu
   * [Instruction Set](./SAP1Emu-Instruction-Set)
   * [Assembly File](./SAP1Emu-Assembly-File-Format)
