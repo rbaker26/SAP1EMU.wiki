@@ -58,6 +58,11 @@ total 76880
 -rwxr-xr-x 1 rbaker rbaker   86424 Apr 30 14:16 SAP1Emu
 ... (etc)
 ```
+Finally, use the links below to install the .Net Core Runtimes:
+* [Linux](https://docs.microsoft.com/en-us/dotnet/core/install/runtime?pivots=os-linux)
+* [Ubuntu 19.04](https://docs.microsoft.com/en-us/dotnet/core/install/linux-package-manager-ubuntu-1910)
+
+
 ## FAQ
 
 ### How do I install the correct .Net Runtimes?
