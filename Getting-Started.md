@@ -61,8 +61,6 @@ total 76880
 ## FAQ
 
 ### How do I install the correct .Net Runtimes?
-This is only needed if you want to run the non-self-contained binaries.  
-
 Microsoft Docs contain all the information you will need to get the proper .Net Runtimes installed.
 Click on your platform to be taken to the correct Microsoft Docs Page.
 * [Windows10](https://docs.microsoft.com/en-us/dotnet/core/install/runtime?pivots=os-windows)
