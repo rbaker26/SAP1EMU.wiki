@@ -41,7 +41,7 @@ ls -l
 
 You should see the following output:
 ```bash
-rbaker@DESKTOP-EUK8SOJ:~/linux-x64-self-contained$ ls -l
+rbaker@DESKTOP-EUK8SOJ:~/SAP1Emu-CLI-linux-x64-self-contained$ ls -l
 total 76880
 -rwxr-xr-x 1 rbaker rbaker  204800 Jan  1 19:01 CommandLine.dll
 -rwxr-xr-x 1 rbaker rbaker  810368 Feb 28 20:55 Microsoft.CSharp.dll
