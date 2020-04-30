@@ -30,8 +30,33 @@ The files come in .zip or .tar file to save space when uploading. You may need s
 
 
 **Linux x64**
+Run the following commands
+```bash
+wget https://github.com/rbaker26/SAP1EMU/releases/download/1.0.6-beta/SAP1Emu-CLI-linux-x64-self-contained.tar
+tar -xvf ./SAP1Emu-CLI-linux-x64-self-contained.tar
+cd linux-x64-self-contained/
+ls -l
+```
 
-
+You should see the following output:
+```bash
+rbaker@DESKTOP-EUK8SOJ:~/linux-x64-self-contained$ ls -l
+total 76880
+-rwxr-xr-x 1 rbaker rbaker  204800 Jan  1 19:01 CommandLine.dll
+-rwxr-xr-x 1 rbaker rbaker  810368 Feb 28 20:55 Microsoft.CSharp.dll
+-rwxr-xr-x 1 rbaker rbaker 1200000 Feb 28 20:55 Microsoft.VisualBasic.Core.dll
+-rwxr-xr-x 1 rbaker rbaker   17280 Feb 28 20:55 Microsoft.VisualBasic.dll
+-rwxr-xr-x 1 rbaker rbaker   20352 Feb 28 20:55 Microsoft.Win32.Primitives.dll
+-rwxr-xr-x 1 rbaker rbaker   59256 Feb 28 20:55 Microsoft.Win32.Registry.dll
+-rwxr-xr-x 1 rbaker rbaker    7168 Apr 30 14:16 SAP1EMU.Assembler.dll
+-rwxr-xr-x 1 rbaker rbaker    1676 Apr 30 14:16 SAP1EMU.Assembler.pdb
+-rwxr-xr-x 1 rbaker rbaker    7168 Apr 30 14:16 SAP1EMU.Engine.dll
+-rwxr-xr-x 1 rbaker rbaker    1644 Apr 30 14:16 SAP1EMU.Engine.pdb
+-rwxr-xr-x 1 rbaker rbaker   20992 Apr 30 14:16 SAP1EMU.Lib.dll
+-rwxr-xr-x 1 rbaker rbaker    8332 Apr 30 14:16 SAP1EMU.Lib.pdb
+-rwxr-xr-x 1 rbaker rbaker   86424 Apr 30 14:16 SAP1Emu
+...
+```
 ## FAQ
 
 ### How do I install the correct .Net Runtimes?
