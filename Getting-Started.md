@@ -20,8 +20,8 @@ The files come in .zip or .tar file to save space when uploading. You may need s
 
 **Windows 10-x64**
 1. Download the SAP1Emu-CLI-win10-x64-self-contained.zip file from the [Releases](../releases/latest) page
-2. Right-Click the .zip file and select _Extract All_  [](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to1.png?raw=true)
-3. On the popup window, click _Extract_ [](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to2.png?raw=true)
+2. Right-Click the .zip file and select _Extract All_  ![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to1.png?raw=true)
+3. On the popup window, click _Extract_ ![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to2.png?raw=true)
 
 
 
