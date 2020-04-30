@@ -15,7 +15,12 @@ LDA addr   // A Register = RAM[addr]
 ADD addr   // A Register = A Register + RAM[addr]
 SUB addr   // A Register = A Register - RAM[addr]
 STA addr   // RAM[addr] = A Register
+STB addr   // RAM[addr] = B Register
 JMP addr   // Program Counter = RAM[addr]
+JEQ addr   // If A=0, Program Counter = RAM[addr] 
+JNQ addr   // If A!=0, Program Counter = RAM[addr] 
+JLT addr   // If A<0, Program Counter = RAM[addr] 
+JGT addr   // If A>0, Program Counter = RAM[addr] 
 OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
 NOP 0x0    // No Operation (must come after HLT)
