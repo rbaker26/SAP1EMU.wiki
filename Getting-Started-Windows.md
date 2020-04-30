@@ -48,5 +48,5 @@ You should see the following output:
 If you see an error message regarding the .Net Core Runtime, please install using the link about (Extracting the Files, Step #6)
 
 ## You're Done
-Please see the [Your First Program](./Writing your First Program) page to learn how to make the assembly files.
+Please see the [Your First Program](./Writing-your-First-Program) page to learn how to make the assembly files.
 
