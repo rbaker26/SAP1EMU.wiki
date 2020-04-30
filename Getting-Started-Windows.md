@@ -22,19 +22,20 @@ The files come as .zip files to save space when uploading. Windows10 should nati
 6. Use this installer from [Microsoft Docs](https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-desktop-3.1.3-windows-x64-installer) to install the .Net Core Runtime. for Windows10-x64
 
 
-
-
-
 ## Testing the Download
-If you wish to download some premade SAP1Emu Programs and test files, you can download them [here](https://github.com/rbaker26/SAP1EMU/tree/master/test_install)
+The SAP1Emu command-line tools are "run in place".  This means, once downloaded, you can just run the files without running an installer.  
 
-Windows10:
-```bash
-test.bat
+The SAP1Emu GUI will have an all-in-one installer.
+
+To test the download, follow these steps:
+1. Open the folder where the .zip file was extracted to (SAP1Emu-CLI-win10-x64/)
+2. Open Command Prompt in this location by clicking the URL Bar at the top of the File Explorer and enter 
+```cmd 
+cmd
 ```
+  and click _Enter_
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to5.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to5.PNG?raw=true)
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to6.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to6.PNG?raw=true)
 
 
-The test files will inform you if there are any problems running the binaries on your particular system.
-
-Once the test file passes, you are ready to run your first SAP1Emu Program.
 
