@@ -2,7 +2,7 @@
 To get started download the latest release for your system at the [Releases](../releases/latest) page. <br>
 The following Windows platforms will be supported:
 * Windows10-x64 
-* Windows10-ARM (not common)(for low budget tablets)
+* Windows10-ARM (not common - for low budget Windows tablets)
 
 If you already have the proper .Net Runtimes installed on your machine, you can use the regular download for your platform.  If you do not have the proper runtimes installed or you are seeing runtime errors, try the Self-Contained version of your platform's release.
 
