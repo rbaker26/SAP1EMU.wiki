@@ -1,13 +1,18 @@
-### SAP1Emu Project - Table of Contents
+### SAP1Emu Project
 * [Home](./home)
 * [The SAP-1 Computer](./The-SAP1-Computer)
 * [Getting Started](./Getting-Started)
+  * [Windows](./Getting-Started-Windows)
+  * [Mac OSX](./Getting-Started-Mac-OSX)
+  * [Linux](./Getting-Started-Linux)
+  * [Your First Program](./Writing-your-First-Program)
 * SAP1Emu
   * [Instruction Set](./SAP1Emu-Instruction-Set)
   * [Assembly File](./SAP1Emu-Assembly-File-Format)
   * [Binary File](./SAP1Emu-Binary-File-Format)
   * [Assembler](./SAP1Emu-Assembler)
   * [Emulator](./SAP1Emu-Emulator)
+
 
 SAP1Emu is a project designed to emulate the SAP-1 Computer featured in the textbook Digital Computer Electronics by Malvino & Brown.
 
