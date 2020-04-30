@@ -2,6 +2,9 @@
 * [Home](./home)
 * [The SAP-1 Computer](./The-SAP1-Computer)
 * [Getting Started](./Getting-Started)
+  * [Windows](./Getting-Started-Windows)
+  * [Mac OSX](./Getting-Started-Mac-OSX)
+  * [Linux](./Getting-Started-Linux)
 * SAP1Emu
   * [Instruction Set](./SAP1Emu-Instruction-Set)
   * [Assembly File](./SAP1Emu-Assembly-File-Format)
