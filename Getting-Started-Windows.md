@@ -1,12 +1,8 @@
 ## Download the Files
 To get started download the latest release for your system at the [Releases](../releases/latest) page. <br>
-The following platforms will be supported:
-* Windows10-x64
-* Windows10-ARM (not common)
-* OSX.10.14-x64
-* Linux-ARM (Raspberry Pi)
-* Linux-x64
-* Linux-MUSL-x64 (not common)
+The following Windows platforms will be supported:
+* Windows10-x64 
+* Windows10-ARM (not common)(for low budget tablets)
 
 If you already have the proper .Net Runtimes installed on your machine, you can use the regular download for your platform.  If you do not have the proper runtimes installed or you are seeing runtime errors, try the Self-Contained version of your platform's release.
 
@@ -16,9 +12,8 @@ This GUI should be able to run on Windows, Linux, and OSX with x64-bit architect
 The GUI program is still under development, but instructions for installing it will be found here.
 
 ## Extracting the Files
-The files come in .zip or .tar file to save space when uploading. You may need some program to unzip them depending on your OS.
+The files come as .zip files to save space when uploading. Windows10 should natively support .zip files.
 
-**Windows 10-x64**
 1. Download the SAP1Emu-CLI-win10-x64-self-contained.zip file from the [Releases](../releases/latest) page
 2. Right-Click the .zip file and select _Extract All_  [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to1.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to1.png?raw=true)
 3. On the popup window, click _Extract_ [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to2.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to2.png?raw=true)
