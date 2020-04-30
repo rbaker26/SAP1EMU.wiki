@@ -55,7 +55,7 @@ total 76880
 -rwxr-xr-x 1 rbaker rbaker   20992 Apr 30 14:16 SAP1EMU.Lib.dll
 -rwxr-xr-x 1 rbaker rbaker    8332 Apr 30 14:16 SAP1EMU.Lib.pdb
 -rwxr-xr-x 1 rbaker rbaker   86424 Apr 30 14:16 SAP1Emu
-...
+... (etc)
 ```
 ## FAQ
 
