@@ -55,6 +55,34 @@ From the _SAP1Emu-CLI-linux-x64/_ directory, the the following:
 
 You should see the following output
 ```bash
+rbaker@DESKTOP-EUK8SOJ:~/SAP1Emu-CLI-linux-x64$ ./SAP1Emu
+SAP1Emu 1.0.0
+Copyright (C) 2020 Bob Baker
+
+ERROR(S):
+  Required option 's, source-file' is missing.
+
+  -s, --source-file     Required.
+                        <FileName>.s Input file containing assembly code.
+                        <FileName>.b Input file containing compilied binary.
+
+  -o, --output-file     (Default: a.out) Place the output into <file>.
+
+  -v, --verbose         Set output to verbose.
+                        (inlcudes debug statements from the engine)
+
+  -V, --very-verbose    Set output to very verbose.
+                        (includes debug statements from the engine and the input file in output)
+
+  -f, --fframe          Include final frame in the output file.
+
+  -F, --Fframe          Include all frames in the output file.
+
+  -d, --debug           Turns on Debug Mode
+
+  --help                Display this help screen.
+
+  --version             Display version information.
 ```
 The test files will inform you if there are any problems running the binaries on your particular system.
 
