@@ -7,6 +7,23 @@ The SAP1Emu Binary File has some pretty simple requirements.
 5. Each line of code must be 8-bits wide
 6. The Binary File cannot have any extra newline characters after the 16th line of code
 
+## Assembly to Binary Table
+```c++
+LDA == 0000
+ADD == 0001
+SUB == 0010
+STA == 0011
+JMP == 0100
+JEQ == 0101
+JNQ == 0110 // Not yet implemented as of 1.0.7-beta
+JLT == 0111 // Not yet implemented as of 1.0.7-beta
+JGT == 1000 // Not yet implemented as of 1.0.7-beta
+...
+OUT == 1110
+HLT == 1111
+NOP == 0000 // Must come after HLT
+```
+
 ## File Example
 On the [Assembly File](./SAP1Emu-Assembly-File-Format) page, the example used the following program:
 ```c++
