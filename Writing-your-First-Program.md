@@ -32,8 +32,8 @@ This program written out in pseudocode would look like this:
 x=11
 x = x + 241
 x = x - 208
-Output("Output =" + x)
-Stop()
+Print("Output =" + x)
+Exit()
 ```
 The output would be the following:
 ```
