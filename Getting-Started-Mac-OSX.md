@@ -14,3 +14,4 @@ The files come as .tar files to save space when uploading. OXS should natively s
 1. Download the SAP1Emu-CLI-osx.10.14-x64.tar file from the [Releases](../releases/latest) page
 2. Save the file to your Desktop
 3. Double Click the .tar file.  MacOSX should automatically extract the file and place it right next to the .tar file [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto1.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto1.png?raw=true)
+4. Open the folder named osx.10.14-x64 and you should see the following contents (you can rename this folder to "SAP1Emu" if you want) [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto7.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto7.png?raw=true)
