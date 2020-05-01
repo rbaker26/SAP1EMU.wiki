@@ -24,6 +24,8 @@ HLT 0x0
 0x0 0xB
 0xF 0x1
 ```
+Make sure there are no trailing whitespaces after the lower nibble or extra newlines after the last instruction.
+
 
 This program written out in pseudocode would look like this:
 ```c++
@@ -38,4 +40,4 @@ The output would be the following:
 Output = 44
 ```
 
-
+Save the program as myFirstProgram.s
