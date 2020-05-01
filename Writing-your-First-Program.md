@@ -1,5 +1,5 @@
 ## The SAP1Emu Assembly Program
-This guide will detail how to write a program in SAP1Emu Assembly. It will not cover all of the possible instructions, so please refer to the following pages for more information:
+This guide will detail how to write a program in SAP1Emu Assembly. It will not cover all of the possible instructions or macros, so please refer to the following pages for more information:
 * [SAP1Emu Instruction Set](./SAP1Emu-Instruction-Set)
 * [SAP1Emu Assembly File Format](./SAP1Emu-Assembly-File-Format)
 
