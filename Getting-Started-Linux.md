@@ -86,3 +86,5 @@ If you see an error regarding .Net Core Runtimes, please refer to these install 
 * [Linux](https://docs.microsoft.com/en-us/dotnet/core/install/runtime?pivots=os-linux)
 * [Ubuntu 19.04](https://docs.microsoft.com/en-us/dotnet/core/install/linux-package-manager-ubuntu-1910)
 
+## You're Done
+Please see the [Your First Program](./Writing-your-First-Program) page to learn how to make the assembly files.
