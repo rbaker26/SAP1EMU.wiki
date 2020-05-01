@@ -5,7 +5,6 @@ The following platforms will be supported:
 * Linux-ARM (Raspberry Pi)
 * Linux-MUSL-x64 (not common)
 
-If you already have the proper .Net Runtimes installed on your machine, you can use the regular download for your platform.  If you do not have the proper runtimes installed or you are seeing runtime errors, try the Self-Contained version of your platform's release.
 
 In addition to the command-line programs, the SAP1Emu Project will also support a single GUI using Electron.NET, a wrapper around Electron allowing for ASP.NET Core Linkage. <br>
 This GUI should be able to run on Windows, Linux, and OSX with x64-bit architecture. ARM will most likely not be supported.
@@ -17,16 +16,16 @@ The files come in .tar file to save space when uploading. You will need _tar_ in
 
 Run the following commands
 ```bash
-wget https://github.com/rbaker26/SAP1EMU/releases/download/1.0.6-beta/SAP1Emu-CLI-linux-x64-self-contained.tar
+wget https://github.com/rbaker26/SAP1EMU/releases/download/1.0.6-beta/SAP1Emu-CLI-linux-x64.tar
 tar -xvf ./SAP1Emu-CLI-linux-x64.tar
-mv linux-x64-self-contained/ SAP1Emu-CLI-linux-x64-self-contained/
-cd SAP1Emu-CLI-linux-x64-self-contained/
+mv linux-x64/ SAP1Emu-CLI-linux-x64/
+cd SAP1Emu-CLI-linux-x64/
 ls -l
 ```
 
 You should see the following output:
 ```bash
-rbaker@DESKTOP-EUK8SOJ:~/SAP1Emu-CLI-linux-x64-self-contained$ ls -l
+rbaker@DESKTOP-EUK8SOJ:~/SAP1Emu-CLI-linux-x64$ ls -l
 total 76880
 -rwxr-xr-x 1 rbaker rbaker  204800 Jan  1 19:01 CommandLine.dll
 -rwxr-xr-x 1 rbaker rbaker  810368 Feb 28 20:55 Microsoft.CSharp.dll
@@ -49,7 +48,7 @@ Finally, use the links below to install the .Net Core Runtimes:
 
 ## Testing the Download
 
-From the _SAP1Emu-CLI-linux-x64-self-contained/_ directory, the the following:
+From the _SAP1Emu-CLI-linux-x64/_ directory, the the following:
 ```bash
 ./SAP1Emu 
 ```
