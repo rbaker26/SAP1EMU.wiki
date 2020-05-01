@@ -32,3 +32,6 @@ cd Desktop/osx.10.14-x64
 ``` 
 You should see the following response:
 [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto11.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto11.png?raw=true)
+
+If you see an error regarding .Net Core Runtimes, please repeat the _Installing the .Net Core Runtime_ section.
+
