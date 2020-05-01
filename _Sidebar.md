@@ -1,7 +1,7 @@
 ### SAP1Emu Project
 * [Home](./home)
 * [The SAP-1 Computer](./The-SAP1-Computer)
-* [Getting Started](./Getting-Started)
+* Getting Started
   * [Windows10](./Getting-Started-Windows)
   * [Mac OSX](./Getting-Started-Mac-OSX)
   * [Linux](./Getting-Started-Linux)
