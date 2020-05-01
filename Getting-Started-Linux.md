@@ -1,10 +1,9 @@
 ## Download the Files
-To get started download the latest release for your system at the [Releases](../releases/latest) page. <br>
+To get started, download the latest release for your system at the [Releases](../releases/latest) page. <br>
 The following platforms will be supported:
 * Linux-x64
 * Linux-ARM (Raspberry Pi)
 * Linux-MUSL-x64 (not common)
-
 
 In addition to the command-line programs, the SAP1Emu Project will also support a single GUI using Electron.NET, a wrapper around Electron allowing for ASP.NET Core Linkage. <br>
 This GUI should be able to run on Windows, Linux, and OSX with x64-bit architecture. ARM will most likely not be supported.
@@ -46,12 +45,12 @@ Finally, use the links below to install the .Net Core Runtimes:
 
 ## Testing the Download
 
-From the _SAP1Emu-CLI-linux-x64/_ directory, the the following:
+From the _SAP1Emu-CLI-linux-x64/_ directory, run the following:
 ```bash
 ./SAP1Emu 
 ```
 
-You should see the following output
+You should see the following output:
 ```bash
 rbaker@DESKTOP-EUK8SOJ:~/SAP1Emu-CLI-linux-x64$ ./SAP1Emu
 SAP1Emu 1.0.0
@@ -82,7 +81,8 @@ ERROR(S):
 
   --version             Display version information.
 ```
-The test files will inform you if there are any problems running the binaries on your particular system.
 
-Once the test file passes, you are ready to run your first SAP1Emu Program.
+If you see an error regarding .Net Core Runtimes, please refer to these install links (duplicated from above)
+* [Linux](https://docs.microsoft.com/en-us/dotnet/core/install/runtime?pivots=os-linux)
+* [Ubuntu 19.04](https://docs.microsoft.com/en-us/dotnet/core/install/linux-package-manager-ubuntu-1910)
 
