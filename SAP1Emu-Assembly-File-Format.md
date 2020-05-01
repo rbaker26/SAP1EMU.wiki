@@ -80,7 +80,7 @@ The following is an example of the same program as above.
 Note how the "..." comes right after the HLT and before the first piece of data.
 During assembly, the assembler will replace the "..." with the correct amount of NOP's to make the program 16 lines long. 
 
-This dramatically increases readability and cuts down on off-by-one errors when manually inserting NOP's into your program.
+This dramatically increases readability and cuts down on off-by-one errors by eliminating the need to manually insert NOP's into your program.
 ```c++
 LDA 0xD
 ADD 0xE
