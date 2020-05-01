@@ -45,7 +45,7 @@ SAP1Emu.exe
 You should see the following output:
 [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to7.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to7.PNG?raw=true)
 
-If you see an error message regarding the .Net Core Runtime, please install using the link about (Extracting the Files, Step #6)
+If you see an error message regarding the .Net Core Runtime, please install using the link in _Installing the .Net Core Runtime_.
 
 ## You're Done
 Please see the [Your First Program](./Writing-your-First-Program) page to learn how to make the assembly files.
