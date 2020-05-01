@@ -16,7 +16,7 @@ ADD addr   // A Register = A Register + RAM[addr]
 SUB addr   // A Register = A Register - RAM[addr]
 STA addr   // RAM[addr] = A Register
 JMP addr   // Program Counter = RAM[addr]
-JEQ addr   // If A=0, Program Counter = RAM[addr]     // Not yet implemented as of 1.0.6-beta
+JEQ addr   // If A==0, Program Counter = RAM[addr]     
 JNQ addr   // If A!=0, Program Counter = RAM[addr]    // Not yet implemented as of 1.0.6-beta
 JLT addr   // If A<0, Program Counter = RAM[addr]     // Not yet implemented as of 1.0.6-beta
 JGT addr   // If A>0, Program Counter = RAM[addr]     // Not yet implemented as of 1.0.6-beta
