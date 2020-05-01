@@ -20,6 +20,12 @@ The files come as .tar files to save space when uploading. OXS should natively s
 Download the .Net Core Runtime form [Microsoft Docs](https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-3.1.3-macos-x64-installer) and run the .pkg file by clicking on it in your browser.  You should see the following: [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto2.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto2.png?raw=true) Continue thought the prompts until you finish.  Once you are done, you can safely move the installer to the trash.  [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto6.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto6.png?raw=true)
 
 ## Testing the Download
+The SAP1Emu command-line tools are "run in place". This means, once downloaded, you can just run the files without running an installer.
+
+The SAP1Emu GUI will have an all-in-one installer.
+
+To test the download, follow these steps:
+
 1. Open the terminal app and navigate to the folder where the files are located. For example:
 ```bash 
 cd Desktop/osx.10.14-x64
