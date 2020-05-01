@@ -17,8 +17,8 @@ LDA 0xF
 ```
 
 This piece of code starts with an instruction and ends with an operand, in this case, a memory address.
-Please Note: <br>
-The SAP1Emu Emulator does not support comments or extra white-space. 
+**Note:** <br>
+The SAP1Emu Emulator does not support comments or extra, trailing white-space. This includes extra newlines at the end of the file.
 In the future, the SAP1Emu might support comments, but it is low on the priority list.
 
 ### Data Section
