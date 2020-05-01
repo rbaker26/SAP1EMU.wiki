@@ -51,6 +51,7 @@ The SAP1Emu command-line tools are "run in place". This means, once downloaded, 
 The SAP1Emu GUI will have an all-in-one installer.
 
 To test the download, follow these steps:
+
 From the _SAP1Emu-CLI-linux-x64/_ directory, run the following:
 ```bash
 ./SAP1Emu 
