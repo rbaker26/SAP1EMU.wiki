@@ -15,7 +15,7 @@ LDA addr   // A Register = RAM[addr]
 ADD addr   // A Register = A Register + RAM[addr]
 SUB addr   // A Register = A Register - RAM[addr]
 STA addr   // RAM[addr] = A Register
-JMP addr   // Program Counter = RAM[addr]
+JMP addr   // Program Counter = addr
 JEQ addr   // If A==0, Program Counter = addr     
 JNQ addr   // If A!=0, Program Counter = addr    // Not yet implemented as of 1.0.7-beta
 JLT addr   // If A<0, Program Counter = adrr     // Not yet implemented as of 1.0.7-beta
