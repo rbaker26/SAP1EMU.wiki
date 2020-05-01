@@ -46,7 +46,11 @@ Use the links below to install the .Net Core Runtimes:
 * [Ubuntu 19.04](https://docs.microsoft.com/en-us/dotnet/core/install/linux-package-manager-ubuntu-1910)
 
 ## Testing the Download
+The SAP1Emu command-line tools are "run in place". This means, once downloaded, you can just run the files without running an installer.
 
+The SAP1Emu GUI will have an all-in-one installer.
+
+To test the download, follow these steps:
 From the _SAP1Emu-CLI-linux-x64/_ directory, run the following:
 ```bash
 ./SAP1Emu 
