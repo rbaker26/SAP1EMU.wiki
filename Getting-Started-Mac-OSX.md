@@ -20,6 +20,15 @@ The files come as .tar files to save space when uploading. OXS should natively s
 . Download the .Net Core Runtime form [Microsoft Docs] (https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-3.1.3-macos-x64-installer) and run the .pkg file by clicking on it in your browser.  You should see the following: [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto2.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto2.png?raw=true) Continue thought the prompts until you finish.  Once you are done, you can safely move the installer to the trash.  [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto6.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto6.png?raw=true)
 
 ## Testing the Download
-1. Open the terminal app and navigate to the folder where the files are located. For example ```bash 
+1. Open the terminal app and navigate to the folder where the files are located. For example:
+```bash 
 cd Desktop/osx.10.14-x64
 ```
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto8.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto8.png?raw=true)
+
+2. Run the following command in the terminal
+```bash
+./SAP1Emu
+``` 
+You should see the following response:
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto9.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto9.png?raw=true)
