@@ -41,3 +41,6 @@ Output = 44
 ```
 
 Save the program as myFirstProgram.s
+
+**Note:**
+If you are using Notepad, make sure to click "File" > "Save As", then on the "Save as Type" combo-box, select "All Files (*)"
