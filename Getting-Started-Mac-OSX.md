@@ -31,4 +31,4 @@ cd Desktop/osx.10.14-x64
 ./SAP1Emu
 ``` 
 You should see the following response:
-[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto9.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto9.png?raw=true)
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto11.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto11.png?raw=true)
