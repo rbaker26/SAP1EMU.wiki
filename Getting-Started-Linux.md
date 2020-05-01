@@ -11,11 +11,11 @@ This GUI should be able to run on Windows, Linux, and OSX with x64-bit architect
 The GUI program is still under development, but instructions for installing it will be found here.
 
 ## Extracting the Files
-The files come in .tar file to save space when uploading. You will need _tar_ installed on you system to extract the files.
+The files come in .tar file to save space when uploading. You will need _tar_ installed on your system to extract the files.
 
 Run the following commands
 ```bash
-wget https://github.com/rbaker26/SAP1EMU/releases/download/1.0.6-beta/SAP1Emu-CLI-linux-x64.tar
+wget https://github.com/rbaker26/SAP1EMU/releases/download/1.0.7-beta/SAP1Emu-CLI-linux-x64.tar
 tar -xvf ./SAP1Emu-CLI-linux-x64.tar
 mv linux-x64/ SAP1Emu-CLI-linux-x64/
 cd SAP1Emu-CLI-linux-x64/
