@@ -10,3 +10,7 @@ The GUI program is still under development, but instructions for installing it w
 
 ## Extracting the Files
 The files come as .tar files to save space when uploading. OXS should natively support .tar files.
+
+1. Download the SAP1Emu-CLI-osx.10.14-x64.tar file from the [Releases](../releases/latest) page
+2. Save the file to your Desktop
+3. Double Click the .tar file.  MacOSX should automatically extract the file and place it right next to the .tar file [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto1.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto1.png?raw=true)
