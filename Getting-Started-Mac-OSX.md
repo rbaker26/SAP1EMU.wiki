@@ -26,7 +26,7 @@ cd Desktop/osx.10.14-x64
 ```
 [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto8.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto8.png?raw=true)
 
-2. Run the following command in the terminal
+2. Once in the correct folder, run the following command in the terminal
 ```bash
 ./SAP1Emu
 ``` 
