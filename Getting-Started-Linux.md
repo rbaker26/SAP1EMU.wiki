@@ -25,22 +25,20 @@ ls -l
 
 You should see the following output:
 ```bash
-rbaker@DESKTOP-EUK8SOJ:~/SAP1Emu-CLI-linux-x64$ ls -l
-total 76880
--rwxr-xr-x 1 rbaker rbaker  204800 Jan  1 19:01 CommandLine.dll
--rwxr-xr-x 1 rbaker rbaker  810368 Feb 28 20:55 Microsoft.CSharp.dll
--rwxr-xr-x 1 rbaker rbaker 1200000 Feb 28 20:55 Microsoft.VisualBasic.Core.dll
--rwxr-xr-x 1 rbaker rbaker   17280 Feb 28 20:55 Microsoft.VisualBasic.dll
--rwxr-xr-x 1 rbaker rbaker   20352 Feb 28 20:55 Microsoft.Win32.Primitives.dll
--rwxr-xr-x 1 rbaker rbaker   59256 Feb 28 20:55 Microsoft.Win32.Registry.dll
--rwxr-xr-x 1 rbaker rbaker    7168 Apr 30 14:16 SAP1EMU.Assembler.dll
--rwxr-xr-x 1 rbaker rbaker    1676 Apr 30 14:16 SAP1EMU.Assembler.pdb
--rwxr-xr-x 1 rbaker rbaker    7168 Apr 30 14:16 SAP1EMU.Engine.dll
--rwxr-xr-x 1 rbaker rbaker    1644 Apr 30 14:16 SAP1EMU.Engine.pdb
--rwxr-xr-x 1 rbaker rbaker   20992 Apr 30 14:16 SAP1EMU.Lib.dll
--rwxr-xr-x 1 rbaker rbaker    8332 Apr 30 14:16 SAP1EMU.Lib.pdb
--rwxr-xr-x 1 rbaker rbaker   86424 Apr 30 14:16 SAP1Emu
-... (etc)
+<name>@<system>:~/SAP1Emu-CLI-linux-x64$ ls -l
+total 376
+-rwxr-xr-x 1 name name   204800 Jan  1 19:01 CommandLine.dll
+-rwxr-xr-x 1 name name     7168 Apr 30 14:16 SAP1EMU.Assembler.dll
+-rwxr-xr-x 1 name name     1676 Apr 30 14:16 SAP1EMU.Assembler.pdb
+-rwxr-xr-x 1 name name     7168 Apr 30 14:16 SAP1EMU.Engine.dll
+-rwxr-xr-x 1 name name     1644 Apr 30 14:16 SAP1EMU.Engine.pdb
+-rwxr-xr-x 1 name name    20992 Apr 30 14:16 SAP1EMU.Lib.dll
+-rwxr-xr-x 1 name name     8332 Apr 30 14:16 SAP1EMU.Lib.pdb
+-rwxr-xr-x 1 name name    86424 Apr 30 14:16 SAP1Emu
+-rwxr-xr-x 1 name name     1950 Apr 30 14:16 SAP1Emu.deps.json
+-rwxr-xr-x 1 name name    14336 Apr 30 14:16 SAP1Emu.dll
+-rwxr-xr-x 1 name name     2952 Apr 30 14:16 SAP1Emu.pdb
+-rwxr-xr-x 1 name name      146 Apr 30 14:16 SAP1Emu.runtimeconfig.json
 ```
 Finally, use the links below to install the .Net Core Runtimes:
 * [Linux](https://docs.microsoft.com/en-us/dotnet/core/install/runtime?pivots=os-linux)
