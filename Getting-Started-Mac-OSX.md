@@ -35,3 +35,5 @@ You should see the following response:
 
 If you see an error regarding .Net Core Runtimes, please repeat the _Installing the .Net Core Runtime_ section.
 
+## You're Done
+Please see the [Your First Program](./Writing-your-First-Program) page to learn how to make the assembly files.
