@@ -13,5 +13,6 @@
   * [Binary File](./SAP1Emu-Binary-File-Format)
   * [Assembler](./SAP1Emu-Assembler)
   * [Emulator](./SAP1Emu-Emulator)
+  * [Version History](./Version-History)
 
 
