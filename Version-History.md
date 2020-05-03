@@ -1,6 +1,6 @@
 # SAP1Emu Project Releases
 This briefly summarized the changes made in each release.  <br>
-For more info, check out the Release and related Pull Requests.
+For more info, check out the Release and its related Pull Requests.
 
 
 ## [1.0.8 - SAP1Emu-CLI (beta)](../../releases/tag/1.0.8-beta)
