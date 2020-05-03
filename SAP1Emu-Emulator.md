@@ -15,3 +15,6 @@ Linux / MacOSX
 ```
 
 See the [Assembly File](./SAP1Emu-Assembly-File-Format) page for more details on how to properly structure a SAP1Emu Assembly File.
+
+
+Stuff about infinite loop detection
