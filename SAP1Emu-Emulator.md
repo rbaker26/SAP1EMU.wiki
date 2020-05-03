@@ -8,7 +8,7 @@ Rem For the Source file, use ".s" for SAP1Emu Assembly Files and ".b" for SAP1Em
 SAP1Emu.exe -s <source_file_name>.s -o <output_file_name>.txt
 ```
 
-Ubuntu 16.04:
+Linux / MacOSX
 ```bash
 # For the Source file, use ".s" for SAP1Emu Assembly Files and ".b" for SAP1Emu Binary Files
 ./SAP1Emu -s <source_file_name>.s -o <output_file_name>.txt
