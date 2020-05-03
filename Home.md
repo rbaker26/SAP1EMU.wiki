@@ -13,6 +13,7 @@
   * [Binary File](./SAP1Emu-Binary-File-Format)
   * [Assembler](./SAP1Emu-Assembler)
   * [Emulator](./SAP1Emu-Emulator)
+  * [Version History](./Version-History)
 
 
 SAP1Emu is a project designed to emulate the SAP-1 Computer featured in the textbook Digital Computer Electronics by Malvino & Brown.
