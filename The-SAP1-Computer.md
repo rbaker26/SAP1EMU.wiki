@@ -19,5 +19,5 @@ It is the job of the Controller/Sequencer to produce the correct microcode to pr
 For example, the signal for load-B-register will be represented as LB_.
 
 The SAP1Emu Project makes some simplifications to the SAP-1 from Malvino, but it accomplishes the same thing.
-For example, the Emulator Engine added a Clock component which acts to implement the Observer Pattern.
+For example, the Emulator Engine added a Clock component that implements the Observer Pattern.
 The use of the Observer Pattern, using IObservable\<T\> and IObserver\<T\>, means the Engine running the emulated hardware doesn't tell the hardware when or where to move data.  The individual components act to their own.  The Engine just keeps the clock going and the right value in the Sequencer.
