@@ -90,7 +90,8 @@ You can also use the long-hand notation:
 SAP1Emu.exe --source-file <inputFile>.s --output-file myProgramOutput.txt
 ```
 
-With no other flags enabled, the contents of **myProgramOutput.txt** could look like this:
+With no other flags enabled, the contents of **myProgramOutput.txt** could look like this:  
+
 ![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputFlag.PNG?raw=true)
 
 ### Verbose Flag
