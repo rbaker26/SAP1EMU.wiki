@@ -51,7 +51,7 @@ Copyright (C) 2020 Bob Baker
   -o, --output-file     (Default: a.out) Place the output into <file>.
 
   -v, --verbose         Set output to verbose.
-                        (inlcudes debug statements from the engine)
+                        (includes debug statements from the engine)
 
   -V, --very-verbose    Set output to very verbose.
                         (includes debug statements from the engine and the input file in output)
@@ -124,7 +124,7 @@ You can also use the long-hand notation:
 SAP1Emu.exe --source-file <your_file_name>.s --fframe
 ```
 
-An example of a possible output of the Final Fram Flag could be the following:
+An example of a possible output of the Final Frame Flag could be the following:
 
 ![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/finalFrame.PNG?raw=true)
 
