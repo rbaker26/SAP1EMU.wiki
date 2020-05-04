@@ -90,6 +90,11 @@ You can also use the long-hand notation:
 SAP1Emu.exe --source-file <inputFile>.s --output-file myProgramOutput.txt
 ```
 
+### Verbose Flag
+**The Verbose Flag has not been implemented as of 1.0.8-beta**
+
+### Very Verbose Flag
+**The Very Verbose Flag has not been implemented as of 1.0.8-beta**
 
 
 
