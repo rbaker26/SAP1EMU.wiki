@@ -41,6 +41,8 @@ The Jump-Category of instructions are not technically Memory Referenced Instruct
 While this is rival nomenclature, this project will refer to the jump instructions as Value Referenced. 
 This includes JMP, JEQ, JNQ, JLT, and JGT.
 
+**Note:** If you use a jump command, for example, **JMP 0x0**, it will jump to the first line in RAM. <br>
+**JMP 0x1** will not jump to the first line of code, but the second line of code because the RAM indexing starts at 0.
 
 ### Macros
 The SAP1Emu Instruction Set also has one macro:
