@@ -110,6 +110,21 @@ With no other flags enabled, the contents of **myProgramOutput.txt** could look 
 ### Very Verbose Flag
 **The Very Verbose Flag has not been implemented as of 1.0.8-beta**
 
+### Final Frame Flag
+The Final Frame Flag includes the final frame in the output file.
+A frame is a snapshot of all of the registers on the SAP1 Computer at that State.  The Final Frame Flag will include the T6 of your last command.
 
+To use the Final Frame Flag, use the following:
+```bash
+SAP1Emu.exe -s <your_file_name>.s -f
+```
+You can also use the long-hand notation:
+```bash
+SAP1Emu.exe --source-file <your_file_name>.s --fframe
+```
+
+An example of a possible output of the Final Fram Flag could be the following:
+
+![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/finalFrame.PNG?raw=true)
 
 Stuff about infinite loop detection
