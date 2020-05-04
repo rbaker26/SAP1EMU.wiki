@@ -29,7 +29,7 @@ The SAP1Emu GUI will have an all-in-one installer.
 
 To test the download, follow these steps:
 1. Open the folder where the .zip file was extracted to (SAP1Emu-CLI-win10-x64/)
-2. Open Command Prompt in this location by clicking the URL Bar at the top of the File Explorer and enter 
+2. Open Command Prompt in this location by clicking the URL Bar at the top of the File Explorer and type 
 ```cmd 
 cmd
 ```
