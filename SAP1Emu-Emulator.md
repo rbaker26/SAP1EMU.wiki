@@ -8,7 +8,8 @@ Once the GUI is release, a separate page in the wiki will be created to cover it
 The only difference between the Windows and Linux/MacOSX versions of the CLI is how to call them from the command line.
 Note the difference between calling the program from the different OS's.
 
-Make sure the directory (folder) that your command prompt is in is the same directory that you downloaded the SAP1Emu Project to.  See []() page for more information.
+Make sure the directory (folder) that your command prompt is pointing to is the same directory that you downloaded the SAP1Emu Project to.  See the appropriate _Getting Started_ page for more information.
+
 Windows 10:
 ```cmd
 SAP1Emu.exe <options>
@@ -22,6 +23,7 @@ Linux / MacOSX
 As you can see only the start of the invocation is different.  The **<options>** part of the command will be the same for all operating systems.
 
 **Note, for the rest of this tutorial, we will assume the Windows invocation of the SAP1 program.  Linux users please adjust accordingly.**
+
 
 ## Flags and Options
 If you run the SAP1 with the **--help** flag, you should see the following:
@@ -52,14 +54,27 @@ Copyright (C) 2020 Bob Baker
   --help                Display this help screen.
 
   --version             Display version information.
+```
 
+**Note: As of the 1.0.8-beta release, some of these options are not implemented yet.**
 
-C:\Users\007ds\Documents\GitHub\SAP1EMU\SAP1EMU.Engine-CLI\bin\Release\netcoreapp3.1>**Note, for the rest of this tutorial, we will assume the Windows invocation of the SAP1 program.  Linux users please adjust accordingly**
-'**Note' is not recognized as an internal or external command,
-operable program or batch file.
+### Source File Flag
+This is the only required flag for the Emulator.  If you do not specify this flag, the Emulator will not run and return an error.
 
+The Source File Flag points the Emulator to the input file that contains your SAP1Emu Program.  This file is read-only and will not be modified by the Emulator.
+
+The Emulator can either can SAP1Emu Assembly Files (filename.s) or SAP1Emu Binary Files (filename.b). This being said, it is much easier to write in SAP1Emu Assembly and binary support is only there for educational purposes.  
 
 See the [Assembly File](./SAP1Emu-Assembly-File-Format) page for more details on how to properly structure a SAP1Emu Assembly File.
 
+If we had a SAP1Emu Assembly File that we wanted to run located in the same directory as the SAP1Emu.exe program, you would use the following to load it into the Emulator.
+
+```bash
+SAP1Emu.exe -s <your_file_name>.s
+```
+You can also use the long-hand notation:
+```bash
+SAP1Emu.exe --source-file <your_file_name>.s
+```
 
 Stuff about infinite loop detection
