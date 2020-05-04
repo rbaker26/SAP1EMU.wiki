@@ -166,4 +166,6 @@ An example of a possible output of the Debug Flag could be the following:
 
 
 ## Other Emulator Features
-Stuff about infinite loop detection
+
+The SAP1Emu Emulator comes with Infinite Loop Detection. <br>
+If your program has an infinite loop, the emulator will automatically exit and display an error. 
