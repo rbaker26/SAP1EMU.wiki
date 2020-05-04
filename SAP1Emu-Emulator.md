@@ -132,8 +132,14 @@ An example of a possible output of the Final Frame Flag could be the following:
 ### All Frames Flag
 With the All Frames Flag, every frame from every TState will be included in the output file.
 
-
-
+To use the All Frames Flag, use the following:
+```bash
+SAP1Emu.exe -s <your_file_name>.s -F
+```
+You can also use the long-hand notation:
+```bash
+SAP1Emu.exe --source-file <your_file_name>.s --Fframe
+```
 
 ## Other Emulator Features
 Stuff about infinite loop detection
