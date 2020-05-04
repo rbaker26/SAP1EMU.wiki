@@ -1,9 +1,16 @@
 # The Command-Line Emulator
 
+### Table of Contents
+* [Calling the Emulator](#Calling-the-Emulator)
+* [Flags and Options](#Flags-and-Options)
+  * [Source File Flag](#Source-File-Flag)
+* [Other Emulator Features]()
+
+
 The SAP1 Emulator has two interfaces, a Command-Line Interface (CLI) and a Graphical-User Interface (GUI).
 As of release 1.0.8-beta, only the CLI has been release and the GUI is still under development.  <br>
 Once the GUI is release, a separate page in the wiki will be created to cover its use.
-[x](#very-verbose-flag)
+
 ## Calling the Emulator
 The only difference between the Windows and Linux/MacOSX versions of the CLI is how to call them from the command line.
 Note the difference between calling the program from the different OS's.
