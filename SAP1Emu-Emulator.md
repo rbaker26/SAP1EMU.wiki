@@ -141,5 +141,10 @@ You can also use the long-hand notation:
 SAP1Emu.exe --source-file <your_file_name>.s --Fframe
 ```
 
+An example of a possible output of the All Frames Flag could be the following:
+![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/allFrames.PNG?raw=true)
+
+
+
 ## Other Emulator Features
 Stuff about infinite loop detection
