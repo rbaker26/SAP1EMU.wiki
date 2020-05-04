@@ -105,10 +105,10 @@ With no other flags enabled, the contents of **myProgramOutput.txt** could look 
 ![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputFlag.PNG?raw=true)
 
 ### Verbose Flag
-**The Verbose Flag has not been implemented as of 1.0.8-beta**
+The Verbose Flag has not been implemented as of 1.0.8-beta
 
 ### Very Verbose Flag
-**The Very Verbose Flag has not been implemented as of 1.0.8-beta**
+The Very Verbose Flag has not been implemented as of 1.0.8-beta
 
 ### Final Frame Flag
 The Final Frame Flag includes the final frame in the output file.
