@@ -5,7 +5,7 @@ For more info, check out the Release and its related Pull Requests.
 
 ## [1.0.8 - SAP1Emu-CLI (beta)](../releases/tag/1.0.8-beta)
 * Added Infinite Loop Detection to Engine
-* Updated Frame.ToString() to output all 8-bits of IReg instead of the just the upper nibble
+* Updated Frame Output to print all 8-bits of IReg instead of the just the upper nibble
 
 ## [1.0.7 - SAP1Emu-CLI (beta)](../releases/tag/1.0.7-beta)
 * Added support for the JEQ instruction
