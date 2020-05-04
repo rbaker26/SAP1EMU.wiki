@@ -145,6 +145,22 @@ An example of a possible output of the All Frames Flag could be the following:
 ![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/allFrames.PNG?raw=true)
 
 
+### Debug Flag
+The Debug Flag allows the user to single-step through their program and set a breakpoint if needed. <br>
+It will show a RAM Dump, the Values of the Registers, and the SAP1 Assembly Code being run.
+
+To use the Debug Flag, use the following
+```bash
+SAP1Emu.exe -s <your_file_name>.s -d
+```
+You can also use the long-hand notation:
+```bash
+SAP1Emu.exe --source-file <your_file_name>.s --debug
+```
+An example of a possible output of the Debug Flag could be the following:
+![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/debug0.PNG?raw=true)
+![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/debug1.PNG?raw=true)
+
 
 ## Other Emulator Features
 Stuff about infinite loop detection
