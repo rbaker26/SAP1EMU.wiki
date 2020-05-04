@@ -158,6 +158,7 @@ You can also use the long-hand notation:
 SAP1Emu.exe --source-file <your_file_name>.s --debug
 ```
 An example of a possible output of the Debug Flag could be the following:
+
 ![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/debug0.PNG?raw=true)
 ![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/debug1.PNG?raw=true)
 
