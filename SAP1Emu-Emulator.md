@@ -128,4 +128,12 @@ An example of a possible output of the Final Frame Flag could be the following:
 
 ![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/finalFrame.PNG?raw=true)
 
+
+### All Frames Flag
+With the All Frames Flag, every frame from every TState will be included in the output file.
+
+
+
+
+## Other Emulator Features
 Stuff about infinite loop detection
