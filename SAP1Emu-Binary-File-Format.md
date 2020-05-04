@@ -18,6 +18,7 @@ JEQ == 0101
 JNQ == 0110 // Not yet implemented as of 1.0.8-beta
 JLT == 0111 // Not yet implemented as of 1.0.8-beta
 JGT == 1000 // Not yet implemented as of 1.0.8-beta
+JIC == 1001 // Not yet implemented as of 1.0.8-beta
 ...
 OUT == 1110
 HLT == 1111
