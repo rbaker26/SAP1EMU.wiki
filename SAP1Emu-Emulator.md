@@ -7,6 +7,7 @@
   * [Output File Flag](#Output-File-Flag)
   * [Verbose Flag](#Verbose-Flag)
   * [Very Verbose Flag](#Very-Verbose-Flag)
+  * [Final Frame Flag](#Final-Frame-Flag)
 * [Other Emulator Features]()
 
 
