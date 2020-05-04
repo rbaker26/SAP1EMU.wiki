@@ -10,7 +10,7 @@
   * [Final Frame Flag](#Final-Frame-Flag)
   * [All Frames Flag](#All-Frames-Flag)
   * [Debug Flag](#Debug-Flag)
-* [Other Emulator Features]()
+* [Other Emulator Features](#Other-Emulator-Features)
 
 
 The SAP1 Emulator has two interfaces, a Command-Line Interface (CLI) and a Graphical-User Interface (GUI).
