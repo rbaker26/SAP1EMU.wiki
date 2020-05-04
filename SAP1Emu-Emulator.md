@@ -78,6 +78,17 @@ SAP1Emu.exe --source-file <your_file_name>.s
 ```
 
 ### Output File Flag
+The Output File Flag designates the desired location of the output of the emulator.  <br>
+It has a default value of **a.out**. This means if you do not specify an output file, it will put the contents of the output into **a.out**.
+
+If you wanted your output to go into a file called **myProgramOutput.txt**, you would use the following:
+```bash
+SAP1Emu.exe -s <inputFile>.s -o myProgramOutput.txt
+```
+You can also use the long-hand notation:
+```bash
+SAP1Emu.exe --source-file <inputFile>.s --output-file myProgramOutput.txt
+```
 
 
 
