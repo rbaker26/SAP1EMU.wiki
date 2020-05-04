@@ -4,6 +4,9 @@
 * [Calling the Emulator](#Calling-the-Emulator)
 * [Flags and Options](#Flags-and-Options)
   * [Source File Flag](#Source-File-Flag)
+  * [Output File Flag](#Output-File-Flag)
+  * [Verbose Flag](#Verbose-Flag)
+  * [Very Verbose Flag](#Very-Verbose-Flag)
 * [Other Emulator Features]()
 
 
