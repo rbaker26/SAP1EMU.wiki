@@ -25,6 +25,8 @@ OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
 NOP 0x0    // No Operation (must come after HLT)
 ```
+**Note:** JIC will not reset the Carry Flag, only another ALU accessing instruction will reset the flag (i.e. ADD, SUB).
+
 With this expanded instruction set, the SAP1Emu emulator can run much more sophisticated programs.
 
 #### Memory Referenced Instructions
