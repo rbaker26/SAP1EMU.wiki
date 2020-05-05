@@ -20,7 +20,7 @@ JEQ addr   // If A==0, Program Counter = addr
 JNQ addr   // If A!=0, Program Counter = addr    // Not yet implemented as of 1.0.8-beta
 JLT addr   // If A<0, Program Counter = adrr     // Not yet implemented as of 1.0.8-beta
 JGT addr   // If A>0, Program Counter = adrr     // Not yet implemented as of 1.0.8-beta
-JIC addr   // If Carry_Flag == 1 (ALU Overflow), Program Counter = arr
+JIC addr   // If Carry_Flag == 1 (ALU Overflow), Program Counter = adrr
 OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
 NOP 0x0    // No Operation (must come after HLT)
