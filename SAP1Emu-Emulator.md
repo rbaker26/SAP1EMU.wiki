@@ -50,7 +50,7 @@ Copyright (C) 2020 Bob Baker
                         <FileName>.s Input file containing assembly code.
                         <FileName>.b Input file containing compilied binary.
 
-  -o, --output-file     (Default: a.out) Place the output into <file>.
+  -o, --output-file     (Default: a.txt) Place the output into <file>.
 
   -v, --verbose         Set output to verbose.
                         (includes debug statements from the engine)
@@ -92,7 +92,7 @@ SAP1Emu.exe --source-file <your_file_name>.s
 
 ### Output File Flag
 The Output File Flag designates the desired location of the output of the emulator.  <br>
-It has a default value of **a.out**. This means if you do not specify an output file, it will put the contents of the output into **a.out**.
+It has a default value of **a.txt**. This means if you do not specify an output file, it will put the contents of the output into **a.txt**.
 
 If you wanted your output to go into a file called **myProgramOutput.txt**, you would use the following:
 ```bash
