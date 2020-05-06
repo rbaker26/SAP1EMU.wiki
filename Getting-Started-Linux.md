@@ -59,9 +59,9 @@ From the _SAP1Emu-CLI-linux-x64/_ directory, run the following:
 
 You should see the following output:
 ```bash
-rbaker@DESKTOP-EUK8SOJ:~/SAP1Emu-CLI-linux-x64$ ./SAP1Emu
-SAP1Emu 1.0.0
-Copyright (C) 2020 Bob Baker
+C:\Users\007ds\Documents\GitHub\SAP1EMU\SAP1EMU.Engine-CLI\bin\Release\netcoreapp3.1>SAP1Emu.exe
+SAP1Emu 1.10.1
+2020 Bob Baker
 
 ERROR(S):
   Required option 's, source-file' is missing.
@@ -81,6 +81,11 @@ ERROR(S):
   -f, --fframe          Include final frame in the output file.
 
   -F, --Fframe          Include all frames in the output file.
+
+  -O, --FOframe         Include Snapshots of the Output Register in the output file.
+                        Parameters:
+                          std           Outputs with formatting
+                          no-format     Outputs wil no formatting
 
   -d, --debug           Turns on Debug Mode
 
