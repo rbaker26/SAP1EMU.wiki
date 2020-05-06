@@ -2,40 +2,40 @@
 This briefly summarized the changes made in each release.  <br>
 For more info, check out the Release and its related Pull Requests.
 
-## [1.0.9 - SAP1Emu-CLI (beta)](../releases/tag/1.0.9-beta)
+## [1.9.0 - SAP1Emu-CLI (beta)](../releases/tag/1.0.9-beta)
 * Added JIC (Jump-If_Carry) Instruction Support
 * Optimized Engine 
 
 
-## [1.0.8 - SAP1Emu-CLI (beta)](../releases/tag/1.0.8-beta)
+## [1.8.0 - SAP1Emu-CLI (beta)](../releases/tag/1.0.8-beta)
 * Added Infinite Loop Detection to Engine
 * Updated Frame Output to print all 8-bits of IReg instead of the just the upper nibble
 
 
-## [1.0.7 - SAP1Emu-CLI (beta)](../releases/tag/1.0.7-beta)
+## [1.7.0 - SAP1Emu-CLI (beta)](../releases/tag/1.0.7-beta)
 * Added support for the JEQ instruction
 
 
-## [1.0.6 - SAP1Emu-CLI (beta)](../releases/tag/1.0.6-beta)
+## [1.6.0 - SAP1Emu-CLI (beta)](../releases/tag/1.0.6-beta)
 * Started consistent naming for Releases
 * Added support for STA and JMP instructions
 
 
-## [1.0.5 SAP1Emu Beta (CLI Only)](../releases/tag/1.0.5)
+## [1.5.0 SAP1Emu Beta (CLI Only)](../releases/tag/1.0.5)
 * Bug Fix - [Nested Directories in Release Binaries](../../issues/17)
 
 
-## [1.0.4 - Added Debug mode to CLI](../releases/tag/1.0.4)
+## [1.4.0 - Added Debug mode to CLI](../releases/tag/1.0.4)
 * Added Debug mode, allows single-stepping through TStates
 * Added -d Flag to Engine CLI to enable Debug mode
 
 
-## [1.0.3 - SAP1Emu - Frame Support Added](../releases/tag/1.0.3)
+## [1.3.0 - SAP1Emu - Frame Support Added](../releases/tag/1.0.3)
 * Added Debug Frames to Engine
 * Updated Engine CLI to include -f and -F flags to toggle Frame output
 
 
-## [1.0.2 - SAP1Emu - First Major Pre-Release](../releases/tag/1.0.2)
+## [1.2.0 - SAP1Emu - First Major Pre-Release](../releases/tag/1.0.2)
 * First release of the Engine CLI
 * Supports Malvino's Instruction Set
   * LDA 
