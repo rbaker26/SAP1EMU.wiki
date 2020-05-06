@@ -15,7 +15,7 @@ The files come in .tar file to save space when uploading. You will need _tar_ in
 
 Run the following commands
 ```bash
-wget https://github.com/rbaker26/SAP1EMU/releases/download/1.10.1-beta/SAP1Emu-CLI-linux-x64.tar
+wget https://github.com/rbaker26/SAP1EMU/releases/download/1.10.2-beta/SAP1Emu-CLI-linux-x64.tar
 tar -xvf ./SAP1Emu-CLI-linux-x64.tar
 mv linux-x64/ SAP1Emu-CLI-linux-x64/
 cd SAP1Emu-CLI-linux-x64/
@@ -60,7 +60,7 @@ From the _SAP1Emu-CLI-linux-x64/_ directory, run the following:
 You should see the following output:
 ```bash
 C:\Users\007ds\Documents\GitHub\SAP1EMU\SAP1EMU.Engine-CLI\bin\Release\netcoreapp3.1>SAP1Emu.exe
-SAP1Emu 1.10.1
+SAP1Emu 1.10.2
 2020 Bob Baker
 
 ERROR(S):
