@@ -168,9 +168,22 @@ You can also use the long-hand notation:
 SAP1Emu.exe --source-file <your_file_name>.s --FOframe std
 ```
 
-will give the following output:
+could give the following output:
 
 [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputStd.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputStd.PNG?raw=true)
+
+The no-format parameter will output the contents of the Output Register at each T6 without formatting: For example:
+```bash
+SAP1Emu.exe -s <your_file_name>.s -O no-format
+```
+You can also use the long-hand notation:
+```bash
+SAP1Emu.exe --source-file <your_file_name>.s --FOframe no-format
+```
+
+could give the following output:
+
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputNoFormat.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputNoFormat.PNG?raw=true)
 
 ### Debug Flag
 The Debug Flag allows the user to single-step through their program and set a breakpoint if needed. <br>
