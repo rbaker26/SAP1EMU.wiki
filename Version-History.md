@@ -2,6 +2,9 @@
 This briefly summarized the changes made in each release.  <br>
 For more info, check out the Release and its related Pull Requests.
 
+## [1.9.1 - SAP1Emu-CLI (beta)](../releases/tag/1.9.1-beta)
+* Large Codebase Refactor
+ 
 ## [1.9.0 - SAP1Emu-CLI (beta)](../releases/tag/1.0.9-beta)
 * Added JIC (Jump-If_Carry) Instruction Support
 * Optimized Engine 
