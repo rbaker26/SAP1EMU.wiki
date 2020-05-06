@@ -154,6 +154,21 @@ SAP1Emu.exe --source-file <your_file_name>.s --Fframe
 An example of a possible output of the All Frames Flag could be the following:
 ![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/allFrames.PNG?raw=true)
 
+### All Output Register Frames Flag
+With the All Output Register Frames Flag, every snapshot of the Output Register from every 6th TState will be included in the output file.
+
+It has two parameters: std and no-format
+
+The std parameter will output the contents of the Output Register at each T6 with formatting: For example:
+```bash
+SAP1Emu.exe -s <your_file_name>.s -O std
+```
+You can also use the long-hand notation:
+```bash
+SAP1Emu.exe --source-file <your_file_name>.s --FOframe std
+```
+will give the following output:
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputStd.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputStd.PNG?raw=true)
 
 ### Debug Flag
 The Debug Flag allows the user to single-step through their program and set a breakpoint if needed. <br>
