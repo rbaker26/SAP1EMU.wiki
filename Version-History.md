@@ -10,7 +10,7 @@ For more info, check out the Release and its related Pull Requests.
 * Optimized Engine 
 
 
-## [1.8.0 - SAP1Emu-CLI (beta)](../releases/tag/1.0.8-beta)
+## [1.8.0 - SAP1Emu-CLI (beta)](../releases/tag/1.8.0-beta)
 * Added Infinite Loop Detection to Engine
 * Updated Frame Output to print all 8-bits of IReg instead of the just the upper nibble
 
