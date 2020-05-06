@@ -167,7 +167,9 @@ You can also use the long-hand notation:
 ```bash
 SAP1Emu.exe --source-file <your_file_name>.s --FOframe std
 ```
+
 will give the following output:
+
 [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputStd.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputStd.PNG?raw=true)
 
 ### Debug Flag
