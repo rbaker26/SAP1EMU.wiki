@@ -9,6 +9,7 @@
   * [Very Verbose Flag](#Very-Verbose-Flag)
   * [Final Frame Flag](#Final-Frame-Flag)
   * [All Frames Flag](#All-Frames-Flag)
+  * [All Output Register Frames Flag](#All-Output-Register-Frames-Flag)
   * [Debug Flag](#Debug-Flag)
 * [Other Emulator Features](#Other-Emulator-Features)
 
