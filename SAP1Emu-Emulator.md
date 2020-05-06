@@ -43,8 +43,11 @@ If you run the SAP1 with the **--help** flag, you should see the following:
 
 ```bash
 C:\>SAP1Emu.exe --help
-SAP1Emu 1.0.8
-Copyright (C) 2020 Bob Baker
+SAP1Emu 1.9.2
+2020 Bob Baker
+
+ERROR(S):
+  Required option 's, source-file' is missing.
 
   -s, --source-file     Required.
                         <FileName>.s Input file containing assembly code.
@@ -53,7 +56,7 @@ Copyright (C) 2020 Bob Baker
   -o, --output-file     (Default: a.txt) Place the output into <file>.
 
   -v, --verbose         Set output to verbose.
-                        (includes debug statements from the engine)
+                        (inlcudes debug statements from the engine)
 
   -V, --very-verbose    Set output to very verbose.
                         (includes debug statements from the engine and the input file in output)
@@ -61,6 +64,11 @@ Copyright (C) 2020 Bob Baker
   -f, --fframe          Include final frame in the output file.
 
   -F, --Fframe          Include all frames in the output file.
+
+  -O, --FOframe         Include Snapshots of the Output Register in the output file.
+                        Parameters:
+                          std           Outputs with formatting
+                          no-format     Outputs wil no formatting
 
   -d, --debug           Turns on Debug Mode
 
