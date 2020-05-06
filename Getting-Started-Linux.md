@@ -70,7 +70,7 @@ ERROR(S):
                         <FileName>.s Input file containing assembly code.
                         <FileName>.b Input file containing compilied binary.
 
-  -o, --output-file     (Default: a.out) Place the output into <file>.
+  -o, --output-file     (Default: a.txt) Place the output into <file>.
 
   -v, --verbose         Set output to verbose.
                         (inlcudes debug statements from the engine)
