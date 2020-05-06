@@ -2,6 +2,9 @@
 This briefly summarized the changes made in each release.  <br>
 For more info, check out the Release and its related Pull Requests.
 
+## [1.9.2 - SAP1Emu-CLI (beta)](../releases/tag/1.9.2-beta)
+* Changed default output file from a.out to a.txt for clarity 
+
 ## [1.9.1 - SAP1Emu-CLI (beta)](../releases/tag/1.9.1-beta)
 * Large Codebase Refactor
  
