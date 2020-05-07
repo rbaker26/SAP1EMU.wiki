@@ -14,10 +14,10 @@ The GUI program is still under development, but instructions for installing it w
 The files come as .zip files to save space when uploading. Windows10 should natively support .zip files.
 
 1. Download the SAP1Emu-CLI-win10-x64.zip file from the [Releases](../releases/latest) page
-2. Right-Click the .zip file and select _Extract All_  [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to1.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to1.png?raw=true)
-3. On the popup window, click _Extract_ [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to2.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to2.png?raw=true)
-4. A new folder should appear next to the .zip file with the same name as the .zip file [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to3.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to3.PNG?raw=true)
-5. Click on this new folder, and you should see the following files  [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to4.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to4.PNG?raw=true)
+2. Right-Click the .zip file and select _Extract All_  [![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to1.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to1.png?raw=true)
+3. On the popup window, click _Extract_ [![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to2.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to2.png?raw=true)
+4. A new folder should appear next to the .zip file with the same name as the .zip file [![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to3.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to3.PNG?raw=true)
+5. Click on this new folder, and you should see the following files  [![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to4.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to4.PNG?raw=true)
 ## Installing the .Net Core Runtime
 Use this installer from [Microsoft Docs](https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-desktop-3.1.3-windows-x64-installer) to install the .Net Core Runtime. for Windows10-x64
 
@@ -34,8 +34,8 @@ To test the download, follow these steps:
 cmd
 ```
   and click _Enter_
-[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to5.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to5.PNG?raw=true)
-[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to6.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to6.PNG?raw=true)
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to5.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to5.PNG?raw=true)
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to6.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to6.PNG?raw=true)
 
 3. Once the Command Prompt window opens, type in the following and _enter_
 ```cmd 
@@ -43,7 +43,7 @@ SAP1Emu.exe
 ```
 
 You should see the following output:
-[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to7.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/windows-how-to7.PNG?raw=true)
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to7.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to7.PNG?raw=true)
 
 If you see an error message regarding the .Net Core Runtime, please install using the link in _Installing the .Net Core Runtime_.
 
