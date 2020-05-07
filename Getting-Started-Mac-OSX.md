@@ -13,11 +13,11 @@ The files come as .tar files to save space when uploading. OXS should natively s
 
 1. Download the SAP1Emu-CLI-osx.10.14-x64.tar file from the [Releases](../releases/latest) page
 2. Save the file to your Desktop
-3. Double Click the .tar file.  MacOSX should automatically extract the file and place it right next to the .tar file [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto1.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto1.png?raw=true)
-4. Open the folder named osx.10.14-x64 and you should see the following contents (you can rename this new folder to "SAP1Emu" if you want) [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto7.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto7.png?raw=true)
+3. Double Click the .tar file.  MacOSX should automatically extract the file and place it right next to the .tar file [![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto1.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto1.png?raw=true)
+4. Open the folder named osx.10.14-x64 and you should see the following contents (you can rename this new folder to "SAP1Emu" if you want) [![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto7.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto7.png?raw=true)
 
 ## Installing the .Net Core Runtime
-Download the .Net Core Runtime form [Microsoft Docs](https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-3.1.3-macos-x64-installer) and run the .pkg file by clicking on it in your browser.  You should see the following: [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto2.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto2.png?raw=true) Continue thought the prompts until you finish.  Once you are done, you can safely move the installer to the trash.  [![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto6.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto6.png?raw=true)
+Download the .Net Core Runtime form [Microsoft Docs](https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-3.1.3-macos-x64-installer) and run the .pkg file by clicking on it in your browser.  You should see the following: [![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto2.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto2.png?raw=true) Continue thought the prompts until you finish.  Once you are done, you can safely move the installer to the trash.  [![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto6.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto6.png?raw=true)
 
 ## Testing the Download
 The SAP1Emu command-line tools are "run in place". This means, once downloaded, you can just run the files without running an installer.
@@ -30,14 +30,14 @@ To test the download, follow these steps:
 ```bash 
 cd Desktop/osx.10.14-x64
 ```
-[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto8.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto8.png?raw=true)
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto8.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto8.png?raw=true)
 
 2. Once in the correct folder, run the following command in the terminal
 ```bash
 ./SAP1Emu
 ``` 
 You should see the following response:
-[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto11.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/mac-howto11.png?raw=true)
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto11.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/mac-howto11.png?raw=true)
 
 If you see an error regarding .Net Core Runtimes, please repeat the _Installing the .Net Core Runtime_ section.
 
