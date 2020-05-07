@@ -114,7 +114,7 @@ SAP1Emu.exe --source-file <inputFile>.s --output-file myProgramOutput.txt
 
 With no other flags enabled, the contents of **myProgramOutput.txt** could look like this:  
 
-![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputFlag.PNG?raw=true)
+![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/outputFlag.PNG?raw=true)
 
 ### Verbose Flag
 The Verbose Flag has not been implemented as of 1.0.8-beta
@@ -137,7 +137,7 @@ SAP1Emu.exe --source-file <your_file_name>.s --fframe
 
 An example of a possible output of the Final Frame Flag could be the following:
 
-![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/finalFrame.PNG?raw=true)
+![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/finalFrame.PNG?raw=true)
 
 
 ### All Frames Flag
@@ -153,7 +153,7 @@ SAP1Emu.exe --source-file <your_file_name>.s --Fframe
 ```
 
 An example of a possible output of the All Frames Flag could be the following:
-![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/allFrames.PNG?raw=true)
+![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/allFrames.PNG?raw=true)
 
 ### All Output Register Frames Flag
 With the All Output Register Frames Flag, every snapshot of the Output Register from every 6th TState will be included in the output file.
@@ -171,7 +171,7 @@ SAP1Emu.exe --source-file <your_file_name>.s --FOframe std
 
 could give the following output:
 
-[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputStd.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputStd.PNG?raw=true)
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/outputStd.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/outputStd.PNG?raw=true)
 
 The no-format parameter will output the contents of the Output Register at each T6 without formatting: For example:
 ```bash
@@ -184,7 +184,7 @@ SAP1Emu.exe --source-file <your_file_name>.s --FOframe no-format
 
 could give the following output:
 
-[![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputNoFormat.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/outputNoFormat.PNG?raw=true)
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/outputNoFormat.PNG?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/outputNoFormat.PNG?raw=true)
 
 ### Debug Flag
 The Debug Flag allows the user to single-step through their program and set a breakpoint if needed. <br>
@@ -200,8 +200,8 @@ SAP1Emu.exe --source-file <your_file_name>.s --debug
 ```
 An example of a possible output of the Debug Flag could be the following:
 
-![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/debug0.PNG?raw=true)
-![](https://github.com/rbaker26/SAP1EMU/blob/master/wiki/debug1.PNG?raw=true)
+![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/debug0.PNG?raw=true)
+![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/debug1.PNG?raw=true)
 
 
 ## Other Emulator Features
