@@ -16,6 +16,14 @@
   * [Version History](./Version-History)
 
 # The SAP1Emu Project 
+[![Build Status](https://travis-ci.org/rbaker26/SAP1EMU.svg?branch=master)](https://travis-ci.org/rbaker26/SAP1EMU) 
+[![codecov](https://codecov.io/gh/rbaker26/SAP1EMU/branch/master/graph/badge.svg)](https://codecov.io/gh/rbaker26/SAP1EMU)
+![GitHub All Releases](https://img.shields.io/github/downloads/rbaker26/SAP1EMU/total?color=blue) 
+![GitHub language count](https://img.shields.io/github/languages/count/rbaker26/SAP1EMU) 
+![GitHub top language](https://img.shields.io/github/languages/top/rbaker26/SAP1EMU)
+![GitHub](https://img.shields.io/github/license/rbaker26/SAP1EMU)
+![GitHub tag (latest SemVer)](https://img.shields.io/github/v/tag/rbaker26/SAP1EMU)
+
 SAP1Emu is a project designed to emulate the SAP-1 Computer featured in the textbook Digital Computer Electronics by Malvino & Brown.
 
 SAP-1 stands for "Simple As Possible Computer v1" and it is a common project for college students in Intro to Computer Architecture & Machine Language or Intro to Computer Electronics courses. This project seeks to create a set of applications that can help students debug their programs before running them on a physical SAP-1 computer.
