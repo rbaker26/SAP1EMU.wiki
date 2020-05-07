@@ -2,6 +2,12 @@
 This briefly summarized the changes made in each release.  <br>
 For more info, check out the Release and its related Pull Requests.
 
+## [1.10.2 - SAP1Emu-CLI (beta)](../releases/tag/1.10.2-beta)
+* Bug Fix - Infinite Loop Detector
+
+## [1.10.1 - SAP1Emu-CLI (beta)](../releases/tag/1.10.1-beta)
+* SamVer Fix
+
 ## [1.10.0 - SAP1Emu-CLI (beta)](../releases/tag/1.10.0-beta)
 * Added -O Flag to set output to only the Output Register contents at each T6
 
