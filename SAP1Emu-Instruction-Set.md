@@ -42,7 +42,7 @@ OUT, HLT and NOP are all non-memory referenced instructions.
 #### Value Referenced Instructions 
 The Jump-Category of instructions are not technically Memory Referenced Instructions nor are they Non-Memory/Null Referenced Instructions.  Their operands have meaning but do not reference the RAM directly.  <br>
 While this is trivial nomenclature, this project will refer to the jump instructions as Value Referenced. 
-This includes JMP, JEQ, JNQ, JLT, and JGT.
+This includes JMP, JEQ, JNQ, JLT, JGT and JIC.
 
 **Note:** If you use a jump command, for example, **JMP 0x0**, it will jump to the first line in RAM. <br>
 **JMP 0x1** will not jump to the first line of code, but the second line of code because the RAM indexing starts at 0.
