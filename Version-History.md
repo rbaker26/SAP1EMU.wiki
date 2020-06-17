@@ -2,7 +2,11 @@
 This briefly summarized the changes made in each release.  <br>
 For more info, check out the Release and its related Pull Requests.
 
-## [1.12.0 - SAP1Emu-CLI (beta)](../releases/tag/1.12.0)
+## [1.12.1 - SAP1Emu](../releases/tag/1.12.1)
+* Added Ben Eater Opcodes.
+* LDI not yet implamented.
+
+## [1.12.0 - SAP1Emu](../releases/tag/1.12.0)
 * Added additional OpCode Support via JSON config file
 
 ## [1.11.0 - SAP1Emu-CLI (beta)](../releases/tag/1.11.0)
