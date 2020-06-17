@@ -2,6 +2,12 @@
 This briefly summarized the changes made in each release.  <br>
 For more info, check out the Release and its related Pull Requests.
 
+## [1.12.0 - SAP1Emu-CLI (beta)](../releases/tag/1.12.0)
+* 
+
+## [1.11.0 - SAP1Emu-CLI (beta)](../releases/tag/1.11.0)
+* 
+
 ## [1.10.2 - SAP1Emu-CLI (beta)](../releases/tag/1.10.2-beta)
 * Bug Fix - Infinite Loop Detector
 
