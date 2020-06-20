@@ -8,6 +8,7 @@ All SAP1Emu Assembly Files must end with the ".s" extension.
 
 ## The Assembly File
 SAP1Emu Assembly Files are broken up into two different sections: Program and Data, and have at max 16 lines of code.
+_Note:_ This does not include whitespace lines or comments.
 
 ### Program Section
 Each line of code must have an instruction and an operand.
