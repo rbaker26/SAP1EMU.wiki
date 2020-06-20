@@ -33,6 +33,8 @@ For example:
 The SAP1Emu Emulator supports #-style comments. Anything after a '#' will be ignored until a '\n'.
 For example, here is a picture of comments being used in the GUI:
  
+[![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to1.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/windows-how-to1.png?raw=true)
+
 ### Example SAP1Emu Program
 Here we have a SAP1Emu Assembly Program with its pseudocode below it:
 ```c++
