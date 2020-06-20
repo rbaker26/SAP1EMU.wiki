@@ -44,6 +44,7 @@ HLT == 1111
 ```
 
 ## File Example
+**NOTE:** The following examples will use the SAP1Emu Instruction Set<br>
 On the [Assembly File](./SAP1Emu-Assembly-File-Format) page, the example used the following program:
 ```c++
 LDA 0xD
