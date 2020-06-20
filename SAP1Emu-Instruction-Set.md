@@ -37,7 +37,21 @@ NOP 0x0    // No Operation (must come after HLT)
 With this expanded instruction set, the SAP1Emu emulator can run much more sophisticated programs.
 
 ## Ben Eater's Instruction Set
-
+In his video, Ben Eater uses a slightly different instruction set than Malvino.  This is probably to assist his Sequencer optimizations. <br>
+In this set, the binary values are slightly different, but that shouldn't matter unless you are programming in binary.
+The GUI program does have an Assembler built in where you can see your program assembled into different binaries depending on the set used.
+```c++
+NOP 0x0    // No Operation (must come after HLT) 
+ADD addr   // A Register = A Register + RAM[addr]
+SUB addr   // A Register = A Register - RAM[addr]
+STA addr   // RAM[addr] = A Register
+LDI value  // Loads a 4-bit value into the A Register // Not yet implemented
+JMP addr   // Program Counter = addr
+JIC addr   // If Carry_Flag == 1 (ALU Overflow), Program Counter = adrr
+JEQ addr   // If A==0, Program Counter = addr     
+OUT 0x0    // Output Register = A Register
+HLT 0x0    // Halt Execution
+```
 #### Memory Referenced Instructions
 A memory referenced instruction is an instruction that takes a memory address as its operand.
 All memory address in SAP1Emu Assembly must be a 4-bit hex value in the form 0xH. <br>
