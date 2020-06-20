@@ -7,7 +7,7 @@ For more about SAP1Emu Binary files, visit the [Binary File](./SAP1Emu-Binary-Fi
 All SAP1Emu Assembly Files must end with the ".s" extension.
 
 ## The Assembly File
-SAP1Emu Assembly Files are broken up into two different sections: Program and Data, and have at max 16 lines of code.
+SAP1Emu Assembly Files are broken up into two different sections: Program and Data, and have at max 16 lines of code. <br>
 _Note:_ This does not include whitespace lines or comments.
 
 ### Program Section
