@@ -5,8 +5,6 @@
 * [Flags and Options](#Flags-and-Options)
   * [Source File Flag](#Source-File-Flag)
   * [Output File Flag](#Output-File-Flag)
-  * [Verbose Flag](#Verbose-Flag)
-  * [Very Verbose Flag](#Very-Verbose-Flag)
   * [Final Frame Flag](#Final-Frame-Flag)
   * [All Frames Flag](#All-Frames-Flag)
   * [All Output Register Frames Flag](#All-Output-Register-Frames-Flag)
