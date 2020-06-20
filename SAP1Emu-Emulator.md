@@ -44,38 +44,38 @@ If you run the SAP1 with the **--help** flag, you should see the following:
 
 ```bash
 C:\>SAP1Emu.exe --help
-SAP1Emu 1.9.2
+SAP1Emu 1.13.0
 2020 Bob Baker
 
 ERROR(S):
   Required option 's, source-file' is missing.
 
-  -s, --source-file     Required.
-                        <FileName>.s Input file containing assembly code.
-                        <FileName>.b Input file containing compilied binary.
+  -s, --source-file       Required.
+                          <FileName>.s Input file containing assembly code.
+                          <FileName>.b Input file containing compilied binary.
 
-  -o, --output-file     (Default: a.txt) Place the output into <file>.
+  -o, --output-file       (Default: a.txt) Place the output into <file>.
 
-  -v, --verbose         Set output to verbose.
-                        (inlcudes debug statements from the engine)
+  -f, --fframe            Include final frame in the output file.
 
-  -V, --very-verbose    Set output to very verbose.
-                        (includes debug statements from the engine and the input file in output)
+  -F, --Fframe            Include all frames in the output file.
 
-  -f, --fframe          Include final frame in the output file.
+  -O, --FOfragitme        Include Snapshots of the Output Register in the output file.
+                          Parameters:
+                            std         Outputs with formatting
+                            no-format   Outputs wil no formatting
 
-  -F, --Fframe          Include all frames in the output file.
+  -d, --debug             Turns on Debug Mode
 
-  -O, --FOframe         Include Snapshots of the Output Register in the output file.
-                        Parameters:
-                          std           Outputs with formatting
-                          no-format     Outputs wil no formatting
+  -i, --instructionSet    (Default: SAP1Emu) Sets the Instruction Set to use
+                          Parameters:
+                            SAP1Emu     Uses expanded SAP1EMU Instruction Set (default)
+                            Malvino     Uses Malvino's Instruction Set
+                            BenEater    Uses Ben Eater's Instruction Set
 
-  -d, --debug           Turns on Debug Mode
+  --help                  Display this help screen.
 
-  --help                Display this help screen.
-
-  --version             Display version information.
+  --version               Display version information.
 ```
 
 **Note: As of the 1.0.8-beta release, some of these options are not implemented yet.**
