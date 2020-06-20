@@ -52,6 +52,9 @@ JEQ addr   // If A==0, Program Counter = addr
 OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
 ```
+
+## Semantics and Definitions
+ 
 #### Memory Referenced Instructions
 A memory referenced instruction is an instruction that takes a memory address as its operand.
 All memory address in SAP1Emu Assembly must be a 4-bit hex value in the form 0xH. <br>
