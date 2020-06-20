@@ -17,9 +17,7 @@ LDA 0xF
 ```
 
 This piece of code starts with an instruction and ends with an operand, in this case, a memory address.
-**Note:** <br>
-The SAP1Emu Emulator does not support comments or extra, trailing white-space. This includes extra newlines at the end of the file.
-In the future, the SAP1Emu might support comments, but it is low on the priority list.
+
 
 ### Data Section
 Data can be entered into the Data Section of the program which occurs after the HLT statement.
