@@ -37,7 +37,7 @@ NOP 0x0    // No Operation (must come after HLT)
 With this expanded instruction set, the SAP1Emu emulator can run much more sophisticated programs.
 
 ## Ben Eater's Instruction Set
-In his video, Ben Eater uses a slightly different instruction set than Malvino.  This is probably to assist his Sequencer optimizations. <br>
+In his videos, Ben Eater uses a slightly different instruction set than Malvino.  This is probably to assist his Sequencer optimizations. <br>
 In this set, the binary values are slightly different, but that shouldn't matter unless you are programming in binary.
 The GUI program does have an Assembler built in where you can see your program assembled into different binaries depending on the set used.
 ```c++
