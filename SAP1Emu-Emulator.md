@@ -202,6 +202,21 @@ An example of a possible output of the Debug Flag could be the following:
 ![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/debug0.PNG?raw=true)
 ![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/debug1.PNG?raw=true)
 
+### Instruction Set Flag
+The Instruction Set Flag allows the user to choose between different instruction sets.  <br>
+As of 1.13.0, the supported instruction sets are:
+ * SAP1Emu Expanded Set - Default
+ * Malvino Restricted Set 
+ * Ben Eater Set
+
+To use the Debug Flag, use the following
+```bash
+SAP1Emu.exe -s <your_file_name>.s -i SAP1Emu
+```
+You can also use the long-hand notation:
+```bash
+SAP1Emu.exe --source-file <your_file_name>.s --instructionSet Malvino   
+```
 
 ## Other Emulator Features
 
