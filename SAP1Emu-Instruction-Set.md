@@ -36,6 +36,8 @@ NOP 0x0    // No Operation (must come after HLT)
 
 With this expanded instruction set, the SAP1Emu emulator can run much more sophisticated programs.
 
+## Ben Eater's Instruction Set
+
 #### Memory Referenced Instructions
 A memory referenced instruction is an instruction that takes a memory address as its operand.
 All memory address in SAP1Emu Assembly must be a 4-bit hex value in the form 0xH. <br>
@@ -49,7 +51,7 @@ OUT, HLT and NOP are all non-memory referenced instructions.
 #### Value Referenced Instructions 
 The Jump-Category of instructions are not technically Memory Referenced Instructions nor are they Non-Memory/Null Referenced Instructions.  Their operands have meaning but do not reference the RAM directly.  <br>
 While this is trivial nomenclature, this project will refer to the jump instructions as Value Referenced. 
-This includes JMP, JEQ, JNQ, JLT, JGT and JIC.
+This includes JMP, JEQ, JNQ, JLT, JGT, and JIC.
 
 **Note:** If you use a jump command, for example, **JMP 0x0**, it will jump to the first line in RAM. <br>
 **JMP 0x1** will not jump to the first line of code, but the second line of code because the RAM indexing starts at 0.
