@@ -8,6 +8,7 @@ The SAP1Emu Binary File has some pretty simple requirements.
 6. The Binary File cannot have any extra newline characters after the 16th line of code
 
 ## Assembly to Binary Table
+### Malvino and SAP1Emu Instruction Sets
 ```c++
 LDA == 0000
 ADD == 0001
@@ -23,6 +24,25 @@ JIC == 1001
 OUT == 1110
 HLT == 1111
 NOP == 0000 // Must come after HLT
+```
+
+### Ben Eater's Instruction Set
+```c++
+NOP == 0000 // Must come after HLT
+LDA == 0001
+ADD == 0010
+SUB == 0011
+STA == 0100
+JMP == 0100
+JEQ == 0101
+JNQ == 0110 // Not yet implemented
+JLT == 0111 // Not yet implemented
+JGT == 1000 // Not yet implemented
+JIC == 1001 
+...
+OUT == 1110
+HLT == 1111
+
 ```
 
 ## File Example
