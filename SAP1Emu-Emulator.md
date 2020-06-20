@@ -9,6 +9,7 @@
   * [All Frames Flag](#All-Frames-Flag)
   * [All Output Register Frames Flag](#All-Output-Register-Frames-Flag)
   * [Debug Flag](#Debug-Flag)
+  * [Instruction Set Flag](#Instruction-Set-Flag)
 * [Other Emulator Features](#Other-Emulator-Features)
 
 
