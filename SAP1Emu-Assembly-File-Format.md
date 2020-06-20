@@ -28,6 +28,11 @@ For example:
 0xA 0x8    // 168
 0x0 0x1    // 1
 ```
+
+### Comments
+The SAP1Emu Emulator supports #-style comments. Anything after a '#' will be ignored until a '\n'.
+For example, here is a picture of comments being used in the GUI:
+ 
 ### Example SAP1Emu Program
 Here we have a SAP1Emu Assembly Program with its pseudocode below it:
 ```c++
