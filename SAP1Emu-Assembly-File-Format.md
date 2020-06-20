@@ -30,7 +30,7 @@ For example:
 ```
 
 ### Comments
-The SAP1Emu Emulator supports #-style comments. Anything after a '#' will be ignored until a '\n'.
+The SAP1Emu Emulator supports #-style comments. Anything after a '#' will be ignored until a '\n'. <br>
 For example, here is a picture of comments being used in the GUI:
  
 [![](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/comments_gui.png?raw=true)](https://github.com/rbaker26/SAP1EMU/blob/master/.wiki/comments_gui.png?raw=true)
