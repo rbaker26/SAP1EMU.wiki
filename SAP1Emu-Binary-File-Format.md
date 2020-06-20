@@ -33,12 +33,10 @@ LDA == 0001
 ADD == 0010
 SUB == 0011
 STA == 0100
-JMP == 0100
-JEQ == 0101
-JNQ == 0110 // Not yet implemented
-JLT == 0111 // Not yet implemented
-JGT == 1000 // Not yet implemented
-JIC == 1001 
+LDI == 0101 // Not yet implemented
+JMP == 0110
+JIC == 0111
+JEQ == 1000
 ...
 OUT == 1110
 HLT == 1111
