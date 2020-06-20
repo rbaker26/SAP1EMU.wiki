@@ -3,7 +3,7 @@ Currently, the SAP1Emu Project supports 3 different instruction sets.
  2. Malvino Restricted Set
  3. Ben Eater's Set
 
-The desired set can be chosen by the user in the CLI version with the Instruction Set Flag (see [Emulator CLI](./SAP1Emu-Emulator#Instruction-Set-Flag)) and in the GUI via a dropdown menu.
+The desired set can be chosen by the user in the CLI version with the Instruction Set Flag (see [Emulator CLI](./SAP1Emu-Emulator#instruction-set-flag)) and in the GUI via a dropdown menu.
 
 ## Malvino's SAP-1 Instruction Set
 The SAP-1 Computer outlined by Malvino supported only five instructions:
