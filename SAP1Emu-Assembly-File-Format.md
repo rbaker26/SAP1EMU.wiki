@@ -24,9 +24,9 @@ Data can be entered into the Data Section of the program which occurs after the 
 To input data, simply convert your values into two 4-bit hex values separated by a space.
 For example:
 ```c++
-0xF 0xF    # 255
-0xA 0x8    # 168
-0x0 0x1    # 1
+0xF 0xF    // 255
+0xA 0x8    // 168
+0x0 0x1    // 1
 ```
 
 ### Comments
