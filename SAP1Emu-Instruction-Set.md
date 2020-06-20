@@ -15,8 +15,8 @@ OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
 ```
 
-## SAP1Emu's Expanded Instruction Set
-The SAP1Emu Project expands on this by adding more instructions.  It is still fully compatible with Malvino's instruction set without any side effects. If you don't want to use the expanded instruction set, you simply don't use them in your program.
+## SAP1Emu's Extended Instruction Set
+The SAP1Emu Project expands on this by adding more instructions.  It is still fully compatible with Malvino's instruction set without any side effects. All Malvino coded will run as SAP1Emu code, but SAP1Emu code is not backwards compatible with Malvino code.
 ```c++
 LDA addr   // A Register = RAM[addr] 
 ADD addr   // A Register = A Register + RAM[addr]
