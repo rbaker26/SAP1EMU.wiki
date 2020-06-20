@@ -1,6 +1,9 @@
 ## FAQ
 
-### How do I install the correct .Net Runtimes?
+### Does the GUI installation need the .Net Runtimes installed?
+No, the GUI is completely "stand-alone". Simply run the install file for your platform and it should work.
+
+### How do I install the correct .Net Runtimes for the CLI?
 Refer to the Windows, MacOSX, and Linux pages in this section before trying these links.
 
 
