@@ -2,6 +2,10 @@
 This briefly summarized the changes made in each release.  <br>
 For more info, check out the Release and its related Pull Requests.
 
+## [1.13.2 - SAP1Emu](../releases/tag/1.13.2)
+ * Fixed Bug in Infinite Loop Detection
+ * Added Debug Logs
+
 ## [1.13.1 - SAP1Emu](../releases/tag/1.13.1)
  * Fixed Bug in Load from File in GUI
  * Added Save to File in GUI
