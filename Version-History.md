@@ -2,6 +2,12 @@
 This briefly summarized the changes made in each release.  <br>
 For more info, check out the Release and its related Pull Requests.
 
+## [1.13.1 - SAP1Emu](../releases/tag/1.13.1)
+ * Fixed Bug in Load from File in GUI
+ * Added Save to File in GUI
+
+## [1.13.0 - SAP1Emu](../releases/tag/1.13.0)
+
 ## [1.12.1 - SAP1Emu](../releases/tag/1.12.1)
 * Added Ben Eater Opcodes.
 * LDI not yet implamented.
