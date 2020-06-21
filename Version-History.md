@@ -7,6 +7,8 @@ For more info, check out the Release and its related Pull Requests.
  * Added Save to File in GUI
 
 ## [1.13.0 - SAP1Emu](../releases/tag/1.13.0)
+ * Added Ben Eater OpCodes for GUI
+ * Added support for "Load from File" for GUI
 
 ## [1.12.1 - SAP1Emu](../releases/tag/1.12.1)
 * Added Ben Eater Opcodes.
