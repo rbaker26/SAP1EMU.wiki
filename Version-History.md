@@ -2,6 +2,10 @@
 This briefly summarized the changes made in each release.  <br>
 For more info, check out the Release and its related Pull Requests.
 
+## [1.14.0 - SAP1Emu](../releases/tag/1.14.0)
+ * Implemented JNQ, JLT and JGT Jump Instructions 
+ * Updated OpCodes to fix broken jumps ( #52 fixes #44 )
+
 ## [1.13.2 - SAP1Emu](../releases/tag/1.13.2)
  * Fixed Bug in Infinite Loop Detection
  * Added Debug Logs
