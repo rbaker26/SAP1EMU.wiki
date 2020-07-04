@@ -16,9 +16,9 @@ SUB == 0010
 STA == 0011
 JMP == 0100
 JEQ == 0101
-JNQ == 0110 // Not yet implemented
-JLT == 0111 // Not yet implemented
-JGT == 1000 // Not yet implemented
+JNQ == 0110
+JLT == 0111
+JGT == 1000
 JIC == 1001 
 ...
 OUT == 1110
