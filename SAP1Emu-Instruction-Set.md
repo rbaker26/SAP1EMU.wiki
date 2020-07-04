@@ -24,9 +24,9 @@ SUB addr   // A Register = A Register - RAM[addr]
 STA addr   // RAM[addr] = A Register
 JMP addr   // Program Counter = addr
 JEQ addr   // If A==0, Program Counter = addr     
-JNQ addr   // If A!=0, Program Counter = addr    // Not yet implemented
-JLT addr   // If A<0, Program Counter = adrr     // Not yet implemented
-JGT addr   // If A>0, Program Counter = adrr     // Not yet implemented
+JNQ addr   // If A!=0, Program Counter = addr
+JLT addr   // If A<0, Program Counter = adrr (treats A as two's-complement) 
+JGT addr   // If A>0, Program Counter = adrr (treats A as two's-complement) 
 JIC addr   // If Carry_Flag == 1 (ALU Overflow), Program Counter = adrr
 OUT 0x0    // Output Register = A Register
 HLT 0x0    // Halt Execution
