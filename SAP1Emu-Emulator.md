@@ -59,7 +59,7 @@ ERROR(S):
 
   -F, --Fframe            Include all frames in the output file.
 
-  -O, --FOfragitme        Include Snapshots of the Output Register in the output file.
+  -O, --FOframe           Include Snapshots of the Output Register in the output file.
                           Parameters:
                             std         Outputs with formatting
                             no-format   Outputs wil no formatting
