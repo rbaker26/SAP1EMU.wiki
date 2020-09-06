@@ -42,6 +42,7 @@ In this set, the binary values are slightly different, but that shouldn't matter
 The GUI program does have an Assembler built in where you can see your program assembled into different binaries depending on the set used.
 ```c++
 NOP 0x0    // No Operation (must come after HLT) 
+LDA addr   // A Register = RAM[addr] 
 ADD addr   // A Register = A Register + RAM[addr]
 SUB addr   // A Register = A Register - RAM[addr]
 STA addr   // RAM[addr] = A Register
