@@ -2,6 +2,7 @@
 * [Home](./home)
 * [The SAP-1 Computer](./The-SAP1-Computer)
 * Getting Started
+  * [SAP1Emu.net](./Web-App)
   * [Windows10](./Getting-Started-Windows)
   * [Mac OSX](./Getting-Started-Mac-OSX)
   * [Linux](./Getting-Started-Linux)
