@@ -1,3 +1,4 @@
+# A lot of this is outdated. Documentation is slowly moving over to [sap1emu.net/Docs/Docs](https://sap1emu.net/Docs/Docs)
 The SAP-1 Computer has 11 components that work together to move around 8-bit words in a logical path. T
 The components are the following:
 * Program Counter
