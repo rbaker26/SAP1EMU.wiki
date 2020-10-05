@@ -1,3 +1,4 @@
+# A lot of this is outdated. Documentation is slowly moving over to [sap1emu.net/Docs/Docs](https://sap1emu.net/Docs/Docs)
 ## Download the Files
 To get started download the latest release for your system at the [Releases](../releases/latest) page. <br>
 The following Windows platforms will be supported:
