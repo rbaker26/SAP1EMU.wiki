@@ -1,3 +1,4 @@
+# A lot of this is outdated. Documentation is slowly moving over to [sap1emu.net/Docs/Docs](https://sap1emu.net/Docs/Docs)
 # SAP1Emu Project Releases
 This briefly summarized the changes made in each release.  <br>
 For more info, check out the Release and its related Pull Requests.
