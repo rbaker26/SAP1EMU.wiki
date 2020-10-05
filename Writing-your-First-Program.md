@@ -1,3 +1,4 @@
+# A lot of this is outdated. Documentation is slowly moving over to [sap1emu.net/Docs/Docs](https://sap1emu.net/Docs/Docs)
 ## The SAP1Emu Assembly Program
 This guide will detail how to write a program in SAP1Emu Assembly. It will not cover all of the possible instructions or macros, so please refer to the following pages for more information:
 * [SAP1Emu Instruction Set](./SAP1Emu-Instruction-Set)
