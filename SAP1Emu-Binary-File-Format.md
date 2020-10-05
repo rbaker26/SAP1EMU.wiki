@@ -1,3 +1,4 @@
+# A lot of this is outdated. Documentation is slowly moving over to [sap1emu.net/Docs/Docs](https://sap1emu.net/Docs/Docs)
 ## File Requirements 
 The SAP1Emu Binary File has some pretty simple requirements.
 1. All Binary Files must end with the ".b" file extension 
