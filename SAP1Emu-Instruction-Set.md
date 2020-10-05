@@ -1,3 +1,4 @@
+# A lot of this is outdated. Documentation is slowly moving over to [sap1emu.net/Docs/Docs](https://sap1emu.net/Docs/Docs)
 Currently, the SAP1Emu Project supports 3 different instruction sets.
  1. SAP1Emu Extended Set (Default)
  2. Malvino Restricted Set
