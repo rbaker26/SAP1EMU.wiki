@@ -1,2 +1,1 @@
-# in progress 
-if you are using the Web App hosted on SAP1Emu.net, continue to Your First Program.
+# A lot of this is outdated. Documentation is slowly moving over to [sap1emu.net/Docs/Docs](https://sap1emu.net/Docs/Docs)
