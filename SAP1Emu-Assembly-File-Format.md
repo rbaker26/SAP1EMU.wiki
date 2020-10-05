@@ -1,3 +1,4 @@
+# A lot of this is outdated. Documentation is slowly moving over to [sap1emu.net/Docs/Docs](https://sap1emu.net/Docs/Docs)
 ## SAP1Emu Files
 The SAP1Emu Emulator can either take Assembly files or binary files to import the program to execute.
 The Assembly language has a one-to-one mapping into binary so it is possible to write your own binary files if you want.
